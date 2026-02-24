@@ -1,0 +1,1612 @@
+Total rows loaded: 12124
+Sheets loaded: 25
+
+================================================================================
+PACKAGE ANALYSIS
+================================================================================
+
+--- 1a. Unique values in 'After today (Current)' column ---
+Total non-empty entries: 8691
+Numeric values (sorted): [np.float64(0.0), np.float64(0.8), np.float64(1.0), np.float64(2.0), np.float64(2.12), np.float64(2.2), np.float64(2.4), np.float64(2.5), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0), np.float64(7.0), np.float64(8.0), np.float64(9.0), np.float64(10.0), np.float64(11.0), np.float64(11.7), np.float64(12.0), np.float64(12.5), np.float64(13.0), np.float64(14.0), np.float64(15.0), np.float64(16.0), np.float64(17.0), np.float64(17.2), np.float64(18.0), np.float64(18.8), np.float64(19.0), np.float64(19.9), np.float64(20.0), np.float64(21.0), np.float64(21.2), np.float64(21.4), np.float64(21.65), np.float64(22.0), np.float64(22.5), np.float64(22.8), np.float64(23.0), np.float64(24.0), np.float64(24.2), np.float64(25.0), np.float64(26.0), np.float64(26.2), np.float64(26.5), np.float64(27.0), np.float64(27.4), np.float64(28.0), np.float64(28.4), np.float64(29.0), np.float64(30.0), np.float64(31.0), np.float64(32.0), np.float64(32.5), np.float64(34.0), np.float64(34.95), np.float64(35.0), np.float64(36.0), np.float64(38.0), np.float64(40.0), np.float64(41.0), np.float64(42.0), np.float64(42.9), np.float64(43.0), np.float64(44.0), np.float64(45.0), np.float64(46.4), np.float64(48.0), np.float64(50.0), np.float64(50.8), np.float64(53.4), np.float64(55.4), np.float64(56.0), np.float64(58.8), np.float64(59.2), np.float64(61.0), np.float64(63.8), np.float64(64.4), np.float64(64.6), np.float64(65.0), np.float64(67.5), np.float64(70.0), np.float64(70.9), np.float64(71.6), np.float64(72.5), np.float64(73.5), np.float64(73.6), np.float64(75.9), np.float64(76.6), np.float64(76.8), np.float64(76.88), np.float64(77.6), np.float64(78.8), np.float64(80.8), np.float64(83.6), np.float64(84.0), np.float64(84.65), np.float64(86.0), np.float64(87.8), np.float64(88.6), np.float64(88.75), np.float64(90.4), np.float64(90.83), np.float64(91.6), np.float64(92.5), np.float64(92.6), np.float64(93.0), np.float64(93.28), np.float64(94.3), np.float64(95.0), np.float64(95.2), np.float64(95.3), np.float64(97.6), np.float64(100.0), np.float64(101.0), np.float64(102.5), np.float64(102.95), np.float64(103.2), np.float64(103.75), np.float64(104.0), np.float64(105.6), np.float64(107.0), np.float64(108.0), np.float64(108.12), np.float64(108.2), np.float64(108.5), np.float64(108.8), np.float64(110.0), np.float64(110.8), np.float64(111.6), np.float64(112.1), np.float64(112.8), np.float64(113.5), np.float64(114.3), np.float64(119.25), np.float64(119.6), np.float64(120.0), np.float64(125.0), np.float64(128.45), np.float64(129.0), np.float64(129.2), np.float64(129.62), np.float64(130.0), np.float64(130.6), np.float64(130.8), np.float64(134.0), np.float64(135.2), np.float64(136.0), np.float64(136.8), np.float64(140.0), np.float64(142.8), np.float64(143.4), np.float64(143.85), np.float64(144.8), np.float64(153.5), np.float64(153.6), np.float64(155.6), np.float64(156.4), np.float64(156.65), np.float64(157.5), np.float64(159.2), np.float64(160.0), np.float64(160.8), np.float64(161.8), np.float64(164.6), np.float64(165.0), np.float64(166.2), np.float64(167.5), np.float64(169.95), np.float64(170.0), np.float64(170.4), np.float64(171.3), np.float64(172.5), np.float64(172.8), np.float64(177.2), np.float64(177.4), np.float64(179.6), np.float64(180.0), np.float64(180.8), np.float64(180.9), np.float64(182.7), np.float64(183.0), np.float64(184.0), np.float64(185.2), np.float64(185.9), np.float64(186.3), np.float64(188.0), np.float64(189.2), np.float64(190.0), np.float64(191.1), np.float64(191.25), np.float64(192.0), np.float64(192.8), np.float64(193.6), np.float64(195.2), np.float64(196.0), np.float64(196.5), np.float64(197.6), np.float64(197.9), np.float64(198.8), np.float64(200.0), np.float64(201.4), np.float64(202.08), np.float64(202.75), np.float64(204.0), np.float64(204.4), np.float64(205.0), np.float64(205.6), np.float64(205.9), np.float64(208.5), np.float64(210.0), np.float64(210.8), np.float64(210.9), np.float64(214.4), np.float64(215.0), np.float64(215.6), np.float64(218.8), np.float64(220.0), np.float64(221.6), np.float64(226.6), np.float64(227.0), np.float64(228.8), np.float64(229.7), np.float64(230.0), np.float64(234.45), np.float64(234.5), np.float64(236.2), np.float64(236.8), np.float64(237.6), np.float64(238.2), np.float64(238.75), np.float64(239.0), np.float64(240.0), np.float64(240.8), np.float64(242.49), np.float64(243.0), np.float64(243.5), np.float64(243.8), np.float64(244.0), np.float64(244.25), np.float64(245.0), np.float64(245.6), np.float64(246.4), np.float64(247.2), np.float64(248.5), np.float64(250.62), np.float64(252.8), np.float64(254.6), np.float64(255.2), np.float64(256.8), np.float64(257.6), np.float64(259.7), np.float64(260.0), np.float64(260.8), np.float64(262.0), np.float64(262.5), np.float64(262.8), np.float64(263.6), np.float64(265.0), np.float64(267.0), np.float64(267.5), np.float64(270.0), np.float64(270.8), np.float64(271.25), np.float64(271.35), np.float64(275.0), np.float64(275.6), np.float64(275.9), np.float64(276.0), np.float64(277.6), np.float64(279.2), np.float64(280.0), np.float64(281.18), np.float64(281.8), np.float64(282.35), np.float64(282.5), np.float64(283.4), np.float64(286.0), np.float64(288.0), np.float64(290.0), np.float64(290.8), np.float64(291.0), np.float64(291.65), np.float64(292.5), np.float64(294.0), np.float64(294.2), np.float64(295.2), np.float64(296.0), np.float64(296.25), np.float64(299.6), np.float64(300.0), np.float64(300.8), np.float64(302.4), np.float64(302.5), np.float64(304.3), np.float64(304.4), np.float64(305.0), np.float64(309.0), np.float64(309.5), np.float64(310.0), np.float64(311.0), np.float64(313.2), np.float64(314.8), np.float64(315.0), np.float64(318.8), np.float64(320.0), np.float64(320.8), np.float64(320.9), np.float64(321.1), np.float64(321.4), np.float64(324.0), np.float64(325.0), np.float64(325.6), np.float64(328.0), np.float64(328.4), np.float64(329.1), np.float64(330.0), np.float64(330.25), np.float64(330.8), np.float64(330.9), np.float64(331.0), np.float64(332.5), np.float64(333.75), np.float64(335.0), np.float64(336.0), np.float64(337.4), np.float64(340.0), np.float64(340.4), np.float64(340.8), np.float64(340.9), np.float64(341.6), np.float64(341.9), np.float64(343.2), np.float64(343.5), np.float64(347.0), np.float64(348.0), np.float64(348.8), np.float64(349.9), np.float64(350.0), np.float64(353.5), np.float64(353.8), np.float64(356.18), np.float64(357.2), np.float64(357.5), np.float64(357.6), np.float64(358.4), np.float64(359.2), np.float64(359.4), np.float64(360.0), np.float64(363.2), np.float64(364.0), np.float64(365.0), np.float64(365.6), np.float64(365.7), np.float64(366.2), np.float64(366.8), np.float64(368.0), np.float64(368.8), np.float64(370.0), np.float64(372.5), np.float64(374.0), np.float64(374.2), np.float64(375.0), np.float64(375.2), np.float64(377.6), np.float64(378.4), np.float64(378.8), np.float64(379.25), np.float64(380.0), np.float64(381.6), np.float64(383.5), np.float64(384.2), np.float64(384.8), np.float64(386.0), np.float64(389.6), np.float64(390.0), np.float64(391.2), np.float64(392.4), np.float64(392.8), np.float64(392.9), np.float64(394.1), np.float64(395.0), np.float64(395.2), np.float64(395.75), np.float64(395.8), np.float64(396.35), np.float64(397.5), np.float64(397.6), np.float64(398.4), np.float64(398.85), np.float64(400.0), np.float64(400.8), np.float64(401.0), np.float64(404.77), np.float64(404.8), np.float64(405.0), np.float64(405.6), np.float64(406.0), np.float64(406.2), np.float64(408.8), np.float64(410.0), np.float64(410.75), np.float64(410.9), np.float64(412.4), np.float64(412.43), np.float64(413.2), np.float64(414.0), np.float64(415.0), np.float64(416.0), np.float64(417.6), np.float64(420.0), np.float64(420.8), np.float64(424.4), np.float64(425.0), np.float64(425.88), np.float64(427.5), np.float64(428.75), np.float64(428.8), np.float64(430.0), np.float64(430.25), np.float64(432.5), np.float64(435.0), np.float64(436.0), np.float64(437.5), np.float64(440.0), np.float64(440.7), np.float64(440.8), np.float64(442.0), np.float64(442.15), np.float64(442.4), np.float64(442.75), np.float64(443.6), np.float64(443.7), np.float64(444.0), np.float64(446.0), np.float64(449.38), np.float64(450.0), np.float64(451.8), np.float64(455.0), np.float64(456.6), np.float64(457.6), np.float64(458.0), np.float64(460.0), np.float64(462.4), np.float64(464.0), np.float64(465.0), np.float64(466.0), np.float64(469.0), np.float64(471.0), np.float64(472.3), np.float64(474.2), np.float64(475.0), np.float64(478.4), np.float64(478.5), np.float64(478.75), np.float64(479.6), np.float64(480.0), np.float64(481.28), np.float64(483.0), np.float64(485.0), np.float64(487.43), np.float64(488.0), np.float64(488.8), np.float64(490.0), np.float64(492.0), np.float64(495.2), np.float64(496.0), np.float64(496.8), np.float64(497.6), np.float64(497.75), np.float64(500.0), np.float64(500.4), np.float64(500.8), np.float64(501.2), np.float64(502.0), np.float64(502.5), np.float64(502.7), np.float64(504.0), np.float64(504.4), np.float64(505.0), np.float64(510.0), np.float64(510.6), np.float64(512.0), np.float64(513.8), np.float64(514.25), np.float64(517.4), np.float64(517.6), np.float64(518.5), np.float64(520.0), np.float64(522.7), np.float64(525.0), np.float64(525.6), np.float64(528.4), np.float64(528.75), np.float64(528.8), np.float64(530.0), np.float64(532.5), np.float64(534.9), np.float64(535.2), np.float64(535.4), np.float64(536.3), np.float64(536.8), np.float64(537.6), np.float64(540.0), np.float64(543.1), np.float64(545.0), np.float64(545.75), np.float64(546.4), np.float64(546.8), np.float64(550.1), np.float64(554.8), np.float64(555.0), np.float64(555.4), np.float64(559.2), np.float64(559.6), np.float64(560.8), np.float64(563.75), np.float64(564.1), np.float64(565.4), np.float64(568.2), np.float64(569.2), np.float64(569.6), np.float64(570.0), np.float64(572.0), np.float64(572.75), np.float64(575.0), np.float64(575.66), np.float64(576.0), np.float64(576.8), np.float64(576.88), np.float64(577.0), np.float64(577.6), np.float64(577.75), np.float64(584.0), np.float64(584.1), np.float64(587.5), np.float64(590.0), np.float64(590.4), np.float64(590.83), np.float64(591.2), np.float64(593.0), np.float64(594.6), np.float64(595.0), np.float64(596.8), np.float64(597.6), np.float64(598.8), np.float64(600.0), np.float64(602.5), np.float64(604.25), np.float64(605.0), np.float64(605.6), np.float64(606.4), np.float64(607.5), np.float64(609.2), np.float64(610.0), np.float64(612.8), np.float64(613.75), np.float64(617.6), np.float64(620.0), np.float64(624.0), np.float64(626.4), np.float64(629.9), np.float64(630.0), np.float64(630.2), np.float64(630.8), np.float64(633.75), np.float64(635.0), np.float64(636.0), np.float64(639.8), np.float64(640.0), np.float64(640.8), np.float64(641.4), np.float64(643.2), np.float64(647.0), np.float64(648.0), np.float64(648.8), np.float64(649.37), np.float64(649.6), np.float64(660.0), np.float64(660.8), np.float64(661.6), np.float64(662.7), np.float64(663.75), np.float64(665.0), np.float64(668.75), np.float64(671.25), np.float64(671.28), np.float64(672.5), np.float64(674.0), np.float64(674.2), np.float64(677.6), np.float64(678.1), np.float64(680.0), np.float64(680.88), np.float64(682.7), np.float64(683.0), np.float64(684.8), np.float64(685.6), np.float64(686.6), np.float64(690.0), np.float64(691.2), np.float64(691.6), np.float64(692.9), np.float64(693.6), np.float64(694.6), np.float64(695.0), np.float64(696.7), np.float64(697.6), np.float64(698.75), np.float64(704.38), np.float64(704.7), np.float64(706.0), np.float64(710.0), np.float64(711.2), np.float64(712.0), np.float64(712.75), np.float64(712.8), np.float64(714.0), np.float64(715.0), np.float64(716.0), np.float64(718.13), np.float64(718.8), np.float64(725.0), np.float64(729.6), np.float64(730.0), np.float64(731.2), np.float64(735.0), np.float64(737.4), np.float64(737.6), np.float64(740.0), np.float64(744.2), np.float64(745.0), np.float64(750.0), np.float64(760.0), np.float64(760.8), np.float64(765.0), np.float64(768.8), np.float64(769.0), np.float64(775.2), np.float64(776.0), np.float64(776.9), np.float64(777.5), np.float64(786.0), np.float64(790.0), np.float64(790.4), np.float64(791.2), np.float64(793.3), np.float64(794.0), np.float64(797.6), np.float64(798.76), np.float64(800.0), np.float64(800.8), np.float64(804.05), np.float64(810.0), np.float64(812.5), np.float64(814.0), np.float64(815.0), np.float64(818.1), np.float64(820.0), np.float64(820.4), np.float64(825.0), np.float64(827.6), np.float64(828.0), np.float64(829.2), np.float64(834.0), np.float64(834.87), np.float64(837.6), np.float64(840.0), np.float64(844.5), np.float64(845.63), np.float64(848.8), np.float64(849.6), np.float64(856.0), np.float64(857.6), np.float64(859.9), np.float64(860.0), np.float64(865.0), np.float64(865.6), np.float64(867.6), np.float64(868.0), np.float64(871.2), np.float64(871.6), np.float64(873.75), np.float64(880.0), np.float64(884.0), np.float64(888.8), np.float64(891.2), np.float64(894.38), np.float64(894.4), np.float64(895.2), np.float64(900.0), np.float64(902.0), np.float64(904.4), np.float64(908.5), np.float64(910.0), np.float64(912.0), np.float64(912.6), np.float64(917.6), np.float64(920.0), np.float64(920.8), np.float64(924.8), np.float64(925.0), np.float64(926.28), np.float64(926.4), np.float64(928.8), np.float64(930.0), np.float64(935.0), np.float64(939.0), np.float64(944.4), np.float64(945.0), np.float64(947.5), np.float64(947.6), np.float64(950.0), np.float64(957.6), np.float64(960.0), np.float64(962.4), np.float64(969.3), np.float64(971.2), np.float64(971.25), np.float64(973.13), np.float64(973.65), np.float64(979.37), np.float64(980.0), np.float64(983.37), np.float64(987.3), np.float64(996.0), np.float64(997.6), np.float64(998.0), np.float64(1000.0), np.float64(1000.2), np.float64(1001.25), np.float64(1004.0), np.float64(1005.6), np.float64(1008.8), np.float64(1010.4), np.float64(1019.2), np.float64(1021.88), np.float64(1021.9), np.float64(1030.0), np.float64(1035.0), np.float64(1037.6), np.float64(1039.9), np.float64(1041.7), np.float64(1050.0), np.float64(1050.4), np.float64(1051.6), np.float64(1055.0), np.float64(1059.6), np.float64(1063.6), np.float64(1063.8), np.float64(1068.75), np.float64(1071.6), np.float64(1075.0), np.float64(1077.6), np.float64(1080.0), np.float64(1082.0), np.float64(1086.9), np.float64(1093.8), np.float64(1094.4), np.float64(1095.0), np.float64(1096.8), np.float64(1100.0), np.float64(1100.4), np.float64(1102.5), np.float64(1106.25), np.float64(1109.0), np.float64(1110.0), np.float64(1115.0), np.float64(1117.6), np.float64(1117.65), np.float64(1119.2), np.float64(1120.5), np.float64(1123.87), np.float64(1128.8), np.float64(1130.4), np.float64(1136.25), np.float64(1140.0), np.float64(1149.38), np.float64(1153.2), np.float64(1157.6), np.float64(1169.2), np.float64(1170.0), np.float64(1174.8), np.float64(1177.5), np.float64(1179.2), np.float64(1182.0), np.float64(1190.9), np.float64(1194.0), np.float64(1200.0), np.float64(1202.5), np.float64(1203.75), np.float64(1207.5), np.float64(1210.0), np.float64(1214.4), np.float64(1214.8), np.float64(1220.0), np.float64(1222.24), np.float64(1228.0), np.float64(1228.8), np.float64(1229.6), np.float64(1230.0), np.float64(1231.2), np.float64(1231.6), np.float64(1232.8), np.float64(1234.4), np.float64(1235.0), np.float64(1237.2), np.float64(1245.0), np.float64(1248.8), np.float64(1253.1), np.float64(1260.0), np.float64(1271.25), np.float64(1276.88), np.float64(1277.3), np.float64(1277.6), np.float64(1278.75), np.float64(1279.0), np.float64(1282.6), np.float64(1284.2), np.float64(1285.0), np.float64(1290.0), np.float64(1290.4), np.float64(1292.8), np.float64(1296.4), np.float64(1296.7), np.float64(1300.0), np.float64(1305.0), np.float64(1305.2), np.float64(1317.87), np.float64(1330.0), np.float64(1330.5), np.float64(1339.2), np.float64(1342.5), np.float64(1349.6), np.float64(1349.9), np.float64(1355.0), np.float64(1357.2), np.float64(1363.17), np.float64(1364.0), np.float64(1365.0), np.float64(1365.6), np.float64(1366.0), np.float64(1370.0), np.float64(1370.4), np.float64(1372.5), np.float64(1373.2), np.float64(1380.0), np.float64(1387.5), np.float64(1389.7), np.float64(1390.0), np.float64(1404.38), np.float64(1405.0), np.float64(1407.6), np.float64(1411.6), np.float64(1415.0), np.float64(1420.0), np.float64(1424.2), np.float64(1436.0), np.float64(1437.6), np.float64(1445.37), np.float64(1458.8), np.float64(1475.0), np.float64(1475.2), np.float64(1475.6), np.float64(1499.2), np.float64(1500.0), np.float64(1520.0), np.float64(1532.5), np.float64(1541.0), np.float64(1548.8), np.float64(1555.2), np.float64(1575.0), np.float64(1612.8), np.float64(1617.5), np.float64(1619.2), np.float64(1620.0), np.float64(1645.6), np.float64(1659.2), np.float64(1660.0), np.float64(1668.5), np.float64(1680.0), np.float64(1689.6), np.float64(1702.5), np.float64(1710.8), np.float64(1715.2), np.float64(1727.0), np.float64(1727.5), np.float64(1737.6), np.float64(1740.0), np.float64(1745.0), np.float64(1760.0), np.float64(1769.6), np.float64(1779.2), np.float64(1780.0), np.float64(1817.6), np.float64(1830.8), np.float64(1840.0), np.float64(1860.0), np.float64(1872.5), np.float64(1880.0), np.float64(1907.6), np.float64(1920.0), np.float64(1939.2), np.float64(1940.0), np.float64(1965.0), np.float64(1980.0), np.float64(2000.0), np.float64(2010.0), np.float64(2032.5), np.float64(2086.8), np.float64(2099.2), np.float64(2117.5), np.float64(2202.5), np.float64(2219.2), np.float64(2259.2), np.float64(2375.2), np.float64(2430.0), np.float64(2535.2), np.float64(2539.2), np.float64(2550.0), np.float64(2640.0), np.float64(2660.0), np.float64(2699.2), np.float64(2760.0), np.float64(2824.0), np.float64(2840.0), np.float64(2849.6), np.float64(2880.0), np.float64(4660.0), np.float64(5120.0), np.float64(5300.0)]
+Text values: ['$1380 credit 10% off removal and spa', '$20 off for first time', '$200 paid on 6/1', '$300 credit is too pricey for her', '$500 credit + 2 sessions', '*263.2', '-', '0 kiki', '0 kira 0 flex', '0 kira 1 flex / 2*21days', '0 kira 1 kiri', '0, 0 lower', '0, 1 lower', '0, 3 lower', '0, 3tup', '1 DMS', '1 Kiki', '1 Kira', '1 Kira 1 Kiri', '1 flex', '1 kiki', '1 kiki 1 kira', '1 kiki 1 lashlift', '1 kimi', '1 kimi 1 kira', '1 kimi 1 kiri', '1 kira', '1 kira 1 flex', '1 kira 1 flex / 2*21days', '1 kira 1 kiki', '1 kira 1 kimi', '1 kira 1 kiri', '1 kira 1kiri', '1 kira 2 flex', '1 kira 3 flex', '1 kira 3 kiki', '1 kiri', '1 kiri 1 kira', '1 lashlift', '1, 1 lower', '1, 3tup', "1-2yrs do one time don't want pkg prefer ala carte", '1/ 4 kira', '10 3tup', '10 Kiki 1 Kira', '10 Kira', '10 kiki 1 kira', '10 kira', '10 kira 3 kimi', '10 kiri 2 kimi', '10% off', '10, 1 lower', '10, 2 lower', '10,2*21 days', '10/ old 4 kira', '10kiki', '10kira 5 kiki', '10kiri 1kira', '11 Kiki', '11 kiki 1 kira', '11 kira', '11 kira 2 lower', '11 kira 4kimi 4 lower', '11, no more 21days after this', '11/ old 4 kira', '11kiki 1 kira', '11kira 5 kiki', '12 kiki', '12/ old left 4 kira', '12kira 4kimi 4 lower', '12kira 5 kiki', '12kiri 6kimi', '13 kiki 1 kira', '13kiki 1kira', '13kira 4kimi 4 lower', '13kiri 6kimi', '13kiri 8 kimi', '14 kira 5 kiki', '14 kiri 9 kimi', '14kiki', '14kiki 1kira', '14kiki 2kira', '14kira 4kimi 4 lower', '14kira 5 kiki', '14kira+9kimi', '14kira5kimi', '15 kiki', '15 kira 5 kiki', '15 kiri 10 kimi', '15 kiri 11 kimi', '15 kiri 13 kimi', '15 kiri 9 kimi', '15kira+9kimi', '17 kira 5 kiki', '19kira 8flex', '1Kira 2kimi', '1kiki', '1kiki 1 kira', '1kiki1kira', '1kimi', '1kira', '1kira 1 kiki', '1kira 1 kiri', '1kira 1kimi', '1kira foc 1 kiki (free 7days rectification, lashspa, removal)', '1kira1kiki', '1kiri', '1kiri 1 kira', '1kiri 1kira', '2 Kira 1 Kiki', '2 Kiri 1 Kira', '2 flex', '2 kIra', '2 kiki', '2 kiki 1 lashlift', '2 kimi', '2 kira', '2 kira & 1 kimi from old pkg', '2 kira 1 flex / 2*21days', '2 kira 1 kiki', '2 kira 1 kimi', '2 kira 1 kiri', '2 kira 2 flex', '2 kira 2 flex / 2*21days', '2 kiri 1 kimi', '2 kiri 1 kira', '2 lower', '2 lower, 1x 21 days', '2, 1 lower', '2, 3tup', '2, no more 21 days', '2,2 touchup', '2,3 touchup', '2/ 4 kira', '20kira 6flex', '20kira8flex', '20kira9flex', '22/ 2 21days', '24 kira, 2 flex', '29kimi 9 lower', '2Kira', '2kiki', '2kimi', '2kira', '2kira 1 kiki', '2kira 1 kiri', '2kira 1flex', '2kira 1ikiki', '2kira 1kiki', '2kira 2 touchup', '2kiri 1 kira', "2nd time doing, can't find a suitable one so not consider pkg yet", '2nd time in her life, will consider 6 sessions if she feels that she will do frequently', '3 Kira', '3 Kira 1 Kiri', '3 Kiri 1 Kira', '3 kiki', '3 kiki 1 kira', '3 kiki 1 kiri', '3 kiki 1 lashlift', '3 kimi, 3 flexi', '3 kira', '3 kira & 1 kimi from old pkg', '3 kira 0kimi', '3 kira 1 kimi', '3 kira 2 flex', '3 kira 3 kiki', '3 kiri 1 kimi', '3, 1 lower', '3, 3tup', '3, 4 tup', '3, last tup', '3, no more 21 days', '3/ 0 21days', '3/ 4 kira', '3/9/2024 trial', '3Kira', '3kiki', '3kiki 1flexi', '3kira', '3kira 1 flex', '3kira 1kiki', '3kira 2 kimi', '3kira 2kimi', '3kira2 flex / 1*21days', '4 Kira', '4 Kira 1 Kiri', '4 kiki', '4 kiki 1 kiri', '4 kiki 1 lower', '4 kiki 2flexi', '4 kimi, 3 flexi', '4 kira', '4 kira & 1 kimi from old pkg', '4 kira 1 flex', '4 kira 1 kimi', '4 kira 1 kiri 5lower', '4 kira 2 flex', '4 kira3 flex / 2*21days', '4 old left 1', '4, 1 lower', '4, 3x21', '4, 4 tup', '4, last tup', '4, no more 21 days', '4/ 0 21days', '4/ 1 21days', '437.5 need to check', '4kira 1kiri', '4kira 2kimi', '4kiri 1kimi', '5 (2x touch up)', '5 Kira 1 Kiki', '5 kiki', '5 kiki 1 kira', '5 kiki 1 kiri', '5 kiki 1 lower', '5 kiki 2flexi', '5 kiki/3 lower', '5 kimi, 3 flexi', '5 kira', '5 kira & 1 kimi from old pkg', '5 kira 1 kimi', '5 kira 2 flex', '5 kira 2 kimi', '5 kira 3 flex', '5 kira 5 kiki', '5 kiri 1 kimi', '5, 1 lower', '5, 1tup', '5, 4 tup', '5, last tup', '5, no more 21 days', '5,2*21 days', '5/ 1 21days', '5/ 2 kira', '5kira 2kimi', '5kiri 1kimi', '6 (2x touch up)', '6 Kiki 1 Kira', '6 Kira 1 Kimi', '6 kiki', '6 kiki 1 kira', '6 kimi, 3 flexi', '6 kira', '6 kira & 1 kimi from old pkg', '6 kira 1 kimi', '6 kira 1 kiri', '6 kira 2 flexi (2 touch up)', '6 kira 2 kimi', '6 kira 2kimi 1 touch up', '6 kira 3 kimi', '6, 1 lower', '6, 1kiki', '6, 4 tup', '6, last tup', '6,2*21 days', '6/ 4 kira', '6kiki 1 lashlift', '6kiki/3 lower', '6kira 4 flex', '6kiri 1kimi', '6kiri 1kira1kimi', '7 (2x touch up)', '7 Kiki 1 Kira', '7 kiki', '7 kiki 1 kira', '7 kiki 1 kiri', '7 kimi, 3 flexi', '7 kira', '7 kira 2 flexi', '7 kira 2 kimi', '7 kira 2kimi 1 touch up', '7 kira 2kimi 2 touch up', '7 kira 3 kimi', '7 kira 4 flex', '7 kira/ 3/10 21days', '7 kiri 1kimi', '7, 1 lower', '7, 1/3 touchup', '7,2*21 days', '7/ old 4 kira', '7kiki 1kira', '7kiki2kira', '7kira 5 kiki', '8 / 2*21days', '8 Kiki 1 Kira', '8 Kira 3 Flex', '8 Kiri 1 flex', '8 Kiri 2 flex', '8 kiki', '8 kiki 1 kira', '8 kira', '8 kira 1 kiri', '8 kira 3 kimi', '8 kira 4 flex', '8 kira/ 3/10 21days', '8 kiri 1kimi', '8, 1 lower', '8, 2 tup left', '8, 2/3 touchup', '8,2*21 days', '8/ old 4 kira', '8kiki', '8kiki 2flex', '8kiki2kira', '8kira 5 kiki', '9 Kiki', '9 Kiki 1 Kira', '9 Kira 3 Flex', '9 kiki 1 kira', '9 kira', '9 kira 3 kimi', '9 kira 5 kiki', '9 kira/ 3/10 21days', '9 kiri 1 kimi', '9 kiri 1kira', '9 kiri 2 kimi', '9+1 21days t.up', '9, 1 lower', '9, 1flex', '9, 2 tup left', '9, 2flex', '9,2*21 days', '9/ old 4 kira', '9kiki', "Ah lian cust, and super rush don't want to listen to anything just want to pay money and go", 'Ala carte', 'Always ala carte', 'Always alacarte', 'Amanda buy for her as gift', 'American working in sg for a short period of time', 'Angmo', 'Angmor', 'Auntie first time do lash, will consider', 'Balance $2525', 'Balance $2610', 'Base oversea', 'Came on the event 8/3 or 9/3', 'Check with her again for her next sess, she got no money.', 'Credit Bal: $365', 'Deduct 1 sess', 'Deduct 1sess kiki', 'Deduct pkg', 'Deducted 1 kiki', 'Did kiki trial 16/3', 'Didnt want to pay balance today -.- but manage to ask her pay.', "Don't stay long in SG. foreigner angmo", 'First time doing lashes, 心动iwth 3 sess but still dw to get pkg becus she not sure if she able to get used to it anot.', 'First time doing, wanna see if she can get used to it anot.', 'First time, 1 yr 1 time do', 'Free 1kira to try, if she like will change to 10sess kira pkg', 'Friend coming trial tmr at 12pm 313 outlet, if they like they want to share。 Have usual salon at TAME', 'Get back to me within 3 - 7days, nice but not use to it, also want to discuss with the "husband". Do it for rom.', 'Giving birth next month, prefer adhoc and ala carte', 'Gwen 90907179 both are friend and very niao', 'Have pkg at else where dk real or fake', 'Have pkg elsewhere and 3 sessions too much for her to take', "Have pkg elsewhr wanna see rentention and how long does it last. Usually won't sign for first visit.", 'Her friend got pkg here, she come for trial if like it will use her friend pkg', 'In a rush, need to go airport. But she will let us know within a week', 'Inez Sheen 97916271 sister', 'JUST CHECK SHE HAD PKG AND CAME FOR TRIAL BEFORE 2022', 'Joan sis first time doing lashes', 'Just do for travel tmr', 'Left Side change to D curl', 'Like thick, Millys cust for 10yr+ see retention and get back to me for pkg', 'Max out credit card,', 'Michelle Moh friend, she next sess try Kiki and sign 10+3', 'Might upgrade again to 10+3 will look for me.', 'NO MORE', 'No more 21 days, prefer ala crte. Giving birth too.', 'No nets card', 'No nets no paynow', 'No netts card', 'No pck', 'Not int in pkg', 'Not often do lash ,this is her first time do extension', 'Not staying here', 'Only for oversea', 'Pre-purcahse 21days tup', 'Prefer ala carte', "Pregnant don't want to commit to pkg becus seldom do.", 'Right D10,C10,9 L: D10,11,10', 'STUDENT', "Seldom do lash and don't like to take pkg because don't like the commitment", 'Seldom do lash, only do Ad-hoc', 'Seldom do offer the bundle $100 but she want to finish the other side of thr pkg', 'Seldom do, always but fave voucher go try', "Seldom do, offer one kira one kiri still don't want.", 'Seldome do, and have kids to take care. only do for oversea', "She don't do lashes often always go in jb do lash today do for tmr oversea trip", 'She giving birth next week, always ala carte and go to other salon', 'She got her own salon alr, seldom do and she feel sting', 'She jump around every salon, tot we still have $99', 'She prefer ala carte, she run around and do trial', 'She say stop for very long time. just come back sg to stay she want to see how it goes', 'She wanna see how this lash can last anot, offered $280', 'She wanna see how this lash can last anot, offered $280.', 'She want to see how the retention, offered 2 bundle but she say that she want about 1 weeks time to consider first.', 'Shermaine 91893891 recommend her here. also under trial. she go back decide with her sister.', 'Stay in newzeland come back for visiting family.', 'Super niao just come for trial, as other place she do only $78 near her house', 'Super niao, if she come back next time. SELL credit.', 'Tourist', 'Try J curl next sess', 'Very stingy, dont even want to pay for removal -_- she say not fair to pay for removal ????!?!?!', 'WEIRD so Weird', 'Walk-in student', 'Wants to see if we do consistent, is yes will consider our regular pkg.', 'abit weird', 'add $10 for more vol', 'aft tdy finish', 'ala carte no nets', 'alaways alacarte', 'always ala acrte', 'always ala carte', 'always ala carte come for promo', 'always ala carts no nets', 'always alacarte', 'always go home based. first time come salon', 'ask for discount for removal zzzzz', 'auntie say her usual place no slot so she come', 'bank have problem only cc', 'birthday: 9/6/1994', 'can only pay half because she want to accumulate miles she can only spend $200 on the card ><', 'can use during cny no block off period', 'change all the touchup to one additional session', 'come before', 'come before few times alr and prefer ala carte', 'come before last year', 'come before last yr', 'come before very long ago. only doing for holiday', 'come from drlash', 'come here cause lash chapter close at 6pm', 'coming back tmr', 'coming back to redo', 'complain about hygiene issue', 'complain prev record is wrong lash is too long redo', 'complaint customer', 'consider', 'consider 3 foc 1', 'consider, no often to do lash', 'convert from old package', 'convert package', 'crazy customer', 'credit 1253.10', 'credit 1278.75', 'customer many request . very worried the lash wont last because its very costly', 'deduct 1 sess', 'deduct 1sess', 'deduct from package', 'deduct one', 'deduct one session', 'deduct package rigel 96636474', 'do already she say why so little', 'doing for business conference', 'doing for hols', "dont like her lash :'( she say too muchhhh", 'dont like her lash. find it too long', 'dont like package', 'dont like package. like to do ala carte', 'dont like the lash done she say ends not qiao enough -.-', 'dont live in sg', 'dont reside in singapore. philipino no other mode of payment', 'dont stay in sg', 'dont stay in sg. ethel friend', 'dont stay in singapore', "dont stay in singapore, don't want package, only come back singapore twice a year", 'dont want package', 'drop alot', 'dw pkg, only want ala carte long time do one', 'everything also dont want hahaha', 'everytime dont like our lash', 'everytime only buy 2 sessions', 'fei li bin ren', 'filipino customer', 'find the session stingy', 'finish on Sept', 'finished', 'first first time do lash', 'first time do cannot get used to it haha', 'first time do lash for travel', 'first time do lash lift and just do for wedding', 'first time do. she say got shadow very stressed', 'first time doing just wanna do for event. dont want pkg at all', 'first time doing lashes', 'foreigner', 'from jakarta', 'give carekit next time', 'goes to jlash. find our glue too stingy', 'goes to jo artysen. send follow up text ina week', 'goes to lash chapter do extension', 'goes to lashinc', 'got a package at lashinc alot cheaper than us =.=', 'got anxiety, need keep talk , every 20 mins wake up', 'got existing package in katong', 'got package at browhaus coming here cause she couldnt get a slot with them =.=', 'got package at her usual place in serangoon =.=', 'got package at jlash', 'got package at private room', 'got package with private room', 'have package elsewhere', 'havent ask she say she dont want package liao haha', 'hen niao =.=', 'hen niao she shocked kimi is $150', 'hen stingy', 'her first time doing. want to ask her fmaily what they think of it haha', 'her original lash extension quite thick but she say she want to do 2d', 'her paynow not working', 'her work dont allow lash extension. do this set test water first', 'influencer', 'insisted our weblaunch never say its not for first trial. only want to pay $99', 'issue one invoice', 'jlash customer', 'just done lash 3 days ago', 'last came in 2023', 'last did lash in nov', 'left $2287.5', 'left $2372.50', 'left 1dms', 'left 2 strands', 'left 25 credit', 'left 2kiki', 'left 3', 'meiyou $$', 'meiyou money', 'micro influencer from drlash', 'moving out of sg', 'need to check for 50%', 'nets not working', 'nets not working for her', 'nett off from her old package with remianing 21 touchdays touchup', 'next time do j curl', 'next time do long:d 11,12,13 short:d10,11,12', 'next time do more longer', 'next time try kimi mix long short,she think kimi 太整齐了', 'next time try kiri long short,she think kimi 太整齐了', 'no interest package haha', 'no money. cannot pay $500 at one go >.<', 'no more package', 'no nets no paynow paylah', 'no often do lashes', 'no pkg', 'no response', "nope dw she say don't do often", 'not interested', 'not interested pkg prefer alacate', 'not often to do lash', 'not sgrean', 'not stay in sg', 'old finish,new 13', 'old package all sessions comes with 21 days', 'oldpkg finish new 15', 'one additional session for CR because previously she say she got pckage near her house', 'one session discount in cash. 20 foc 10 too many.', 'one year do once', 'only cc :(', 'only decide when she finish the remaining 4 session', 'only do for event/travel', 'only do for ocassion and prefer YY lash', 'only do once a yr', 'only doing for event', 'only doing for hol', 'only doing for hols', 'only doing for occassion/ travel', 'only doing for travelling', 'only doing for wedding. come before', 'only doing for wedding. she dont do lashes or super rarely do', 'only interested to do ala carte', 'only want ala carte', 'only want to do ala carte', 'only want to do for giving birth', 'our glue too stingy', 'oversea student, interested', 'package from mum', 'paid 24/1 & 5/2/24', 'partial payment', 'prefer ala acrte', 'prefer ala acrte cause seldom do', 'prefer ala cart', 'prefer ala carte', 'prefer alacart', 'prefer alacate', 'prefer qh or zh', 'prefer rounder eyes, C curl', 'pregnant and not too sure how often she will do next time', 'really no money', 'redo tmr in J', 'redo, drop alot', 'reschedule quite a few times since last yr', 'rest of the sessions no 7 days', 'returning customer promo', "rushing don't want to listen", 'second time ala carte', 'second time doing lashes', 'second time here', 'see retention', 'seldom do', 'seldom do and always go to a shop in bouna vista. her daughter recommend her here', 'seldom do lash', 'seldom do lashes. alwayas use magnetic lash', 'seldom do prefer ala carte', 'sell 20+10 can share w friend', 'send followup', 'she consider', 'she did Kiri (dont like) n Kira', 'she dont like package', 'she dont like package :(', 'she dont like us haha', 'she dont stay in sg', 'she dont stay in singapore. live in shenzhen. she say the lash there $40 only lol', 'she dont want package, do alacarte only', 'she got eye infection the last time she went 313. so shes not inclined to get a package unless her current session has no issue', 'she have pck at other salon,this week no slot so she come here do', 'she have regular salon, just nice we have availble slot for her.', 'she hen niao. want to use voucher to pay somemore haha', 'she live in london =.=', 'she might relocate back to london', 'she only doing lash for trip 0.0 used to do lash extension alot now dont want to do le', 'she prefer her own salon', 'she say all the lashes she did previously fall off very fast so no confident to buy', 'she say not thick enough -.-', 'she say only do lashes when shes depressed', 'she say only want to do ala carte', 'she say see this set how first haha', 'she say she do once a year and do in indonesia', 'she say she super seldom do', 'she say she very worried there will be allergic reaction so dont want buy package. she always pangseh our appt since Jan', 'she say super stingy need to try one more sess with milder glue', 'she say the lashes too thick :\\', 'she say this month spend alot cannot spend alr', 'she say today wont buy package wor haha', 'she say too expensive 0.0', 'she say too thick haha', 'she say v long v fake but i ask her do 10 she dont want she want to do longer zzzzzzzzz', 'she say will renew next month, this month over spend.', 'she thought  its $99 :/', 'she want a fast therapist next time. complete in one hr', 'she want consider', 'she want only one strand on each strand of her lash', 'stay far from town and seldom in sg', 'stay tampines and only do for party', 'student', 'study in UK no nets come back once a year', 'super niao ._.', 'super old custome since bali lane', 'super stingy >0<', 'taiwanese', 'this month spend a lot money ,next time sign kiri pkg', 'today deduct 1 sessionns', 'too difficult sell >.<', 'too short coming back on 15th', 'top up amount is wrong', 'top up from old package', 'tourist from indonesia', 'trial discount $10 off', 'trial on 3/7/2022', 'trying out the place on behalf of her boss', 'upgrade old Kiki to Kira, CNY use surcharge+package AC approve', 'used to always do lash. trying to wane off lash extensions now', 'used to haven v serious eye infection. not too sure if doing for china trip.', 'usual therapist not in so come here', 'usually do 3-4d but see our price already only want to do 2d', 'usually do at jlash or drlash', 'usually go homebased do', 'utilise $99 next time', 'v niao', 'very fierce and something wrong', 'very first time, dont want to take pkg', 'very pregnant', 'very scared too thick too obvious hen stress', 'very small girl', 'very stingy', 'very super stingy', 'very troublesome', 'very very sensitive eyes', 'very very very seldom do.', 'very very young girl', 'very weired cust', 'veryniao 要$50做kira', 'visiting Singapore', 'vry vry weird cust', 'waive surcharge', 'waived removal', 'walkin,eye abit sensitive need to 观察', 'want janice', 'want to try out for upcoming daughter wedding', 'wanting friend', "wanting's neighbour's friend", 'we are super expensive >.< she hen shocked', 'xiao meimei no money', 'xibek mafan', 'yuli friend', '心不在焉 Coming back in 1-2hour time. go toilet and consider $900']
+
+--- 1a-2. Unique values in 'After today (New)' column ---
+Total non-empty entries: 1945
+Numeric values (sorted): [np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0), np.float64(7.0), np.float64(8.0), np.float64(9.0), np.float64(10.0), np.float64(11.0), np.float64(12.0), np.float64(13.0), np.float64(14.0), np.float64(15.0), np.float64(17.0), np.float64(19.0), np.float64(20.0), np.float64(21.0), np.float64(22.0), np.float64(23.0), np.float64(24.0), np.float64(25.0), np.float64(26.0), np.float64(27.0), np.float64(28.0), np.float64(29.0), np.float64(30.0), np.float64(31.0), np.float64(33.0), np.float64(38.3), np.float64(45.0), np.float64(50.0), np.float64(66.8), np.float64(73.6), np.float64(78.8), np.float64(95.0), np.float64(125.0), np.float64(144.42), np.float64(188.4), np.float64(195.0), np.float64(205.0), np.float64(285.0), np.float64(296.25), np.float64(300.0), np.float64(310.0), np.float64(346.4), np.float64(349.65), np.float64(357.5), np.float64(362.0), np.float64(365.0), np.float64(365.6), np.float64(397.5), np.float64(399.2), np.float64(405.0), np.float64(436.05), np.float64(465.0), np.float64(497.6), np.float64(498.75), np.float64(500.0), np.float64(540.0), np.float64(551.25), np.float64(596.8), np.float64(600.0), np.float64(602.6), np.float64(637.65), np.float64(648.8), np.float64(657.2), np.float64(700.0), np.float64(705.5), np.float64(716.0), np.float64(725.0), np.float64(731.2), np.float64(732.5), np.float64(736.0), np.float64(737.6), np.float64(752.85), np.float64(757.6), np.float64(800.0), np.float64(839.25), np.float64(858.75), np.float64(865.6), np.float64(872.5), np.float64(925.0), np.float64(950.0), np.float64(1000.0), np.float64(1020.0), np.float64(1048.45), np.float64(1100.0), np.float64(1228.8), np.float64(1231.2), np.float64(1253.1), np.float64(1260.0), np.float64(1263.75), np.float64(1340.0), np.float64(1365.0), np.float64(1365.6), np.float64(1380.0), np.float64(1397.6), np.float64(1500.0), np.float64(2000.0), np.float64(2100.0), np.float64(2283.46), np.float64(2379.08), np.float64(2500.0), np.float64(2710.5), np.float64(2904.38), np.float64(3000.0)]
+Text values: ['$1000 credit 20% off (free removal)', '$1380 credit 15% off all services removal and spa', '$3000 credit 15% off all services, 20% off lash services', '$500 credit', '$500 credit 15% off removal and spa', '$500 credit 5% off removal and spa', '$800 credit 10% off removal and spa', '$800 credit 20% removal and spa', '1 dms', '1 kimi', '1*21days', '10 kiki', '10 kiki 1kira', '10,6tup', '11 3*21days', '11kira, 2flex, 1kiki', '13, 1 Lower', '13, 5', '14, 4 lower', '14ra 5mi', '15kira5kimi', '2 kira', '2 lower', '2022 package ,very long no do lash,she say only do for travel', '250 unpaid', '3 Kimi', '3 kira 1 kiki', '30+10lower', '4 Kimi', '4, 1kiki', '5 Kira 1 Kiri', '5 kiki 1 kira', '5, 1kiki', '50% off bday month', '50% off birthday month', '50% off on bday month', '50% off on bday mth', '50% off on birthday month', '50% off on birthday month (june)', '50% off on birthday month -Oct', '50% off on services on bday mth', '50% off one service on bday month', '50% off one service on birthday month-sept', '50% off one service voucher', '50% on bday month', '6 sessions kira foc 1 (free 7days, removal, lashspa, no exp)', '6, 1kiki', '7 days touchup', '9 kiki', '9 kiki 2 flex', '9 kiki 3 flex', '9 kimi, 5 tup', '9, 5tup', '9, 6 tup', '9,6tup', 'Aug birthday', 'Aware topup to 20foc10 when first time pck', 'BALANCE $700 to be paid next month', 'Consider 10 foc 3 flex/ 4 kiki, get back to us end of mth', 'DO KIRA', 'Finish studies going to move back to indo.  Students', 'Free 1kira to try, if she like will change to 10sess kira pkg', 'March birthday month', 'Mom and daugther share', 'Old 1 (keep 21 days tup to new pck)', 'She prefer 10 kiri but concern the 21 days no more', "She wanna rest her lashes don't want to take pkg and rlly rlly need to consider first.", 'She want to wait for last 1 first to renew', 'She wanted but still studing as it is a commitment, offer $500 for 4 kira (upgrade last kiki to kira) until tonight', 'Studying at Australia', 'alr update her about credit pkg, thn she said old pkg we tell her have 2seesion can do kimi. need to check and get back to her', 'already inform no more per session', 'balance $250', 'bday mth march 50% off one service', 'birthday month 29/5/1994', 'birthday month Oct 50% off', 'birthday month oct', 'birthday mth 50% -May', 'check in during removal', 'china lady', 'come touchup do lashspa', 'crazy', 'deduct one session exceeed touchup', 'doing eyelid surgery again so cannot do lash extension anymore', 'doing lash in cambodia now', 'dw renew no time come', 'feel too short this time, previous is C10,11,10', 'find this sess itchy', 'foc remocal foc lash spa', 'foc removal and lash spa', 'forgt to come', 'hen duo complain', 'her eyes stinging on returning visit need to let her dry her lashes longer', 'if want to topup to kira 464.2', 'insist want to see the box of lashes =.=', 'last session renew', 'mafan and very mean', 'mentioned will be back more often in May and might get the standard $1380 package', 'might be going oversea for work for long. consider first', 'moving to australia', 'new', 'new 10 kira foc 3 kira', 'new 10+3 (3*21days)', 'next round renew', 'next time try kiki if she like will convert', 'no money', 'no money :\\\\', 'not newing', 'not renewing', 'only want to do ala carte', 'perky lash customer', 'prefer zihui', 'say too expensive', 'seldom do lash', 'sell her 3kira $400/3kira+1kiki $450, she dont want renew today, she want consider, f/u she last touch up session >.<', 'she cosider :( she said the session pkg is cheap thn credit', 'she dont like lash extension. want to do lash lift instead', 'she dont want to renew', 'she dont want to renew.want find cheaper place 0.0', 'she feel more expensive , consider first , flw up when her 28/4 touch up', 'she hen niao. she say coming back in 4-5 wks for holiday lash ._.', 'she interested 6 foc 1 flex (foc 2 21days)but long time no do lash need to observe first', 'she maybe want try kiki next time', 'she said have pkg other place, nearby her home alr . :(', 'she say her friend recommended her somewhere cheaper', 'she think about it ,', 'she w', 'she will renew when her last session', 'shes rarely in singapore', 'suddenly rmb she got pkg here. So use finish and stop.', 'taiwanese', 'tell her no session pkg, credit no 7days, she consider', 'told her only left 1380 or 3000', 'use chunjia pkg 91876755', 'very far from her workplace', 'want to do kiri', 'whatsapp her package details', 'when come back for tup will sign either credit or per sess']
+
+--- 1b. Unique values in 'Current Package' column ---
+Total non-empty entries: 8072
+Distinct package names (case-insensitive): 1267
+
+--- 1b-2. Unique values in 'New Package' column ---
+Total non-empty entries: 2280
+Distinct new-package names (case-insensitive): 675
+
+--- 1c. Package name distribution (Current + New, top 40) ---
+   207x  $800 credit 10% off removal and spa
+   164x  $500 credit 5% off removal and spa
+   102x  6 sessions kira foc 1
+    91x  10 sessions kira foc 3 kira
+    88x  $1500 credit 20% off removal and spa
+    55x  $1380 credit 10% off removal and spa
+    55x  $1500 credit 15% off removal and spa
+    54x  $230 cny bundle 10% off
+    53x  10 kira foc 3 kira (free 10*7 days, 3*21 days, lashspa, removal)
+    51x  $2000 credit 20% off removal and spa
+    50x  3 kira foc 1 kiki (free 7 days, removal)
+    47x  10 sessions kira foc 3
+    45x  20 kiki foc 10 kiki
+    43x  $800 credit 15% off removal and spa
+    43x  6 21 days touchup
+    40x  20 kiki foc 10 kiki (free 7 days, removal)
+    40x  6 sessions kiki foc 1
+    39x  6+1
+    39x  6 kira foc 1 kira (free 7 days, lashspa, removal)
+    39x  $500 credit 10% off removal and spa
+    39x  already inform no more per session
+    37x  6 kiki foc 1 kiki (free 7 days, lashspa, removal)
+    37x  10 sessions kira foc 3 kira (removal and spa)
+    36x  10 sessions kiki foc 3 kiki
+    35x  10 sessions kiki foc 3
+    35x  6 sessions kiki foc 1 (free 7days, removal, lashspa)
+    34x  $1380 credit package (10% for all service, 50% bday month,removal,lashspa)
+    34x  6 sessions kira foc 1 kira (removal and spa)
+    31x  $500 credit 20% off removal and spa
+    30x  10 kira foc 3 kira (free 7 days, lashspa, removal)
+    30x  $1000 credit 10% off removal and spa
+    30x  3 21days touchup
+    29x  20 kira foc 10 kira (1 upgrade to kiri) (free 26*7 days, 4*21 days, lashspa, removal)
+    29x  10 kira foc 5 kira (free 3*21 days, 12*7 days, lashspa removal)
+    28x  20 kira foc 10 flexi
+    28x  10 kiki foc 3 kiki
+    28x  10 kimi foc 3 kimi
+    28x  20 foc 10 kimi (7 rectification, removal, lashspa, 10x21days)
+    28x  6 lower lash
+    27x  10 kira foc 3 flexi (free 7 days, removal)
+
+--- 1d. Package type extraction ---
+ Base  Bonus  Total  Sample Text
+-----  -----  -----  ----------------------------------------
+    1      0      1  ask can share 1 session to her friend, wa reply her
+    1      1      2  6 kira foc 1 +1 remaining sess 3years validity
+    2      0      2  2 sessions kiki, foc removal and 7 days touchup
+    3      0      3  3 sessions kira foc removal
+    3      1      4  3 sessions kiri foc 1 kira
+    4      0      4  4 sessions kira
+    4      1      5  convert to 10 kimi foc 4 +1 referral
+    5      0      5  5 sessions lower lash foc 1
+    5      1      6  5 sessions kiki foc 1
+    5      2      7  5+2 dont want renew
+    6      0      6  6 sessions foc 1
+    6      1      7  6+1 kiki (foc lash spa, removal)
+    6      2      8  6 sessions kiki foc 2 kiki foc removal (no touchup)
+    7      1      8  7 session kira foc 1 kira 1 kimi
+    7      2      9  7 sessions 3D foc 2
+    7      3     10  7 sessions kira foc 3 flexible
+    8      6     14  8 sessions kiri foc 6 flexi (8*7days, 6*14days, removal)
+   10      0     10  10 sessions foc 4
+   10      1     11  10 sessions kiki foc 1 kiki foc 2 kira
+   10      2     12  10 sessions kira foc 2 kimi 2 kira
+   10      3     13  10 sessions kira foc 3 (foc 6 touchup and removal)
+   10      4     14  10 foc 4 kiki
+   10      5     15  10 sessions kira foc 5, 2 flexi
+   11      2     13  11 sessions kiri foc 2 kimi
+   12      1     13  12 sessions kiki foc 1 kira
+   12      3     15  top up to 12+3 kira
+   13      1     14  13 sessions kimi foc 1 kiri (free 9*7days, 5*14days, removal, lashspa)
+   13      2     15  13 sessions kira foc 2 flexi  (free 7days, removal, lashspa)
+   14      0     14  14 sessions kimi (6-14days/8-7 days /removal)
+   15      0     15  15 sessions natural belle foc 3
+   15      7     22  15+7
+   20      0     20  20 sessions kira foc removal and spa
+   20      3     23  20 sessions kiki foc 3kiki and $500 credit
+   20      5     25  20+5kiki+6kira
+   20     10     30  20 sessions Kiri foc 10 sess
+   24      0     24  24 sessions kira 6 flex 10 lowerlash (15 14days touchup 2 21days remov
+ 1000     10   1010  Balance $1000 foc 10 Kira foc 3 Kira, 1 Full DMS (free 7 days, removal
+
+--- 1e. Starting session counts (highest 'After today' per customer) ---
+Distribution of positive session-remaining values:
+     0 sessions remaining:     1 occurrences  
+     1 sessions remaining:   771 occurrences  ############################################################
+     2 sessions remaining:   750 occurrences  ############################################################
+     3 sessions remaining:   612 occurrences  ############################################################
+     4 sessions remaining:   529 occurrences  ############################################################
+     5 sessions remaining:   488 occurrences  ############################################################
+     6 sessions remaining:   499 occurrences  ############################################################
+     7 sessions remaining:   496 occurrences  ############################################################
+     8 sessions remaining:   282 occurrences  ############################################################
+     9 sessions remaining:   276 occurrences  ############################################################
+    10 sessions remaining:   276 occurrences  ############################################################
+    11 sessions remaining:   263 occurrences  ############################################################
+    12 sessions remaining:   252 occurrences  ############################################################
+    13 sessions remaining:   370 occurrences  ############################################################
+    14 sessions remaining:    72 occurrences  ####################################
+    15 sessions remaining:    51 occurrences  #########################
+    16 sessions remaining:    27 occurrences  #############
+    17 sessions remaining:    29 occurrences  ##############
+    18 sessions remaining:    30 occurrences  ###############
+    19 sessions remaining:    31 occurrences  ###############
+    20 sessions remaining:    29 occurrences  ##############
+    21 sessions remaining:    38 occurrences  ###################
+    22 sessions remaining:    28 occurrences  ##############
+    23 sessions remaining:    28 occurrences  ##############
+    24 sessions remaining:    37 occurrences  ##################
+    25 sessions remaining:    40 occurrences  ####################
+    26 sessions remaining:    42 occurrences  #####################
+    27 sessions remaining:    31 occurrences  ###############
+    28 sessions remaining:    51 occurrences  #########################
+    29 sessions remaining:    50 occurrences  #########################
+    30 sessions remaining:    69 occurrences  ##################################
+    31 sessions remaining:     3 occurrences  #
+    32 sessions remaining:     2 occurrences  #
+    33 sessions remaining:     2 occurrences  #
+    34 sessions remaining:     2 occurrences  #
+    35 sessions remaining:     2 occurrences  #
+    36 sessions remaining:     1 occurrences  
+    38 sessions remaining:     9 occurrences  ####
+    40 sessions remaining:     3 occurrences  #
+    41 sessions remaining:     1 occurrences  
+    42 sessions remaining:     2 occurrences  #
+    43 sessions remaining:     1 occurrences  
+    44 sessions remaining:     2 occurrences  #
+    45 sessions remaining:     4 occurrences  ##
+    46 sessions remaining:     2 occurrences  #
+    48 sessions remaining:     2 occurrences  #
+    50 sessions remaining:     9 occurrences  ####
+    53 sessions remaining:     2 occurrences  #
+    55 sessions remaining:     1 occurrences  
+    56 sessions remaining:     1 occurrences  
+    58 sessions remaining:     1 occurrences  
+    59 sessions remaining:     2 occurrences  #
+    61 sessions remaining:     1 occurrences  
+    63 sessions remaining:     1 occurrences  
+    64 sessions remaining:     4 occurrences  ##
+    65 sessions remaining:     2 occurrences  #
+    66 sessions remaining:     1 occurrences  
+    67 sessions remaining:     1 occurrences  
+    70 sessions remaining:     4 occurrences  ##
+    71 sessions remaining:     4 occurrences  ##
+    72 sessions remaining:     4 occurrences  ##
+    73 sessions remaining:     3 occurrences  #
+    75 sessions remaining:     2 occurrences  #
+    76 sessions remaining:     4 occurrences  ##
+    77 sessions remaining:     1 occurrences  
+    78 sessions remaining:     5 occurrences  ##
+    80 sessions remaining:     2 occurrences  #
+    83 sessions remaining:     1 occurrences  
+    84 sessions remaining:     3 occurrences  #
+    86 sessions remaining:     1 occurrences  
+    87 sessions remaining:     1 occurrences  
+    88 sessions remaining:     3 occurrences  #
+    90 sessions remaining:     2 occurrences  #
+    91 sessions remaining:     1 occurrences  
+    92 sessions remaining:     3 occurrences  #
+    93 sessions remaining:     2 occurrences  #
+    94 sessions remaining:     2 occurrences  #
+    95 sessions remaining:    19 occurrences  #########
+    97 sessions remaining:     3 occurrences  #
+   100 sessions remaining:     2 occurrences  #
+   101 sessions remaining:     2 occurrences  #
+   102 sessions remaining:     2 occurrences  #
+   103 sessions remaining:     2 occurrences  #
+   104 sessions remaining:     2 occurrences  #
+   105 sessions remaining:     2 occurrences  #
+   107 sessions remaining:     1 occurrences  
+   108 sessions remaining:    10 occurrences  #####
+   110 sessions remaining:     5 occurrences  ##
+   111 sessions remaining:     1 occurrences  
+   112 sessions remaining:     3 occurrences  #
+   113 sessions remaining:     1 occurrences  
+   114 sessions remaining:     5 occurrences  ##
+   119 sessions remaining:     2 occurrences  #
+   120 sessions remaining:     5 occurrences  ##
+   125 sessions remaining:     3 occurrences  #
+   128 sessions remaining:     1 occurrences  
+   129 sessions remaining:     4 occurrences  ##
+   130 sessions remaining:     5 occurrences  ##
+   134 sessions remaining:     1 occurrences  
+   135 sessions remaining:     4 occurrences  ##
+   136 sessions remaining:     2 occurrences  #
+   140 sessions remaining:     4 occurrences  ##
+   142 sessions remaining:     4 occurrences  ##
+   143 sessions remaining:     2 occurrences  #
+   144 sessions remaining:     4 occurrences  ##
+   153 sessions remaining:     4 occurrences  ##
+   155 sessions remaining:     1 occurrences  
+   156 sessions remaining:     2 occurrences  #
+   157 sessions remaining:     1 occurrences  
+   159 sessions remaining:     2 occurrences  #
+   160 sessions remaining:     4 occurrences  ##
+   161 sessions remaining:     1 occurrences  
+   164 sessions remaining:     1 occurrences  
+   165 sessions remaining:     4 occurrences  ##
+   166 sessions remaining:     1 occurrences  
+   167 sessions remaining:     1 occurrences  
+   169 sessions remaining:     2 occurrences  #
+   170 sessions remaining:     3 occurrences  #
+   171 sessions remaining:     1 occurrences  
+   172 sessions remaining:     4 occurrences  ##
+   177 sessions remaining:     2 occurrences  #
+   179 sessions remaining:     1 occurrences  
+   180 sessions remaining:    14 occurrences  #######
+   182 sessions remaining:     1 occurrences  
+   183 sessions remaining:     2 occurrences  #
+   184 sessions remaining:     1 occurrences  
+   185 sessions remaining:     3 occurrences  #
+   186 sessions remaining:     1 occurrences  
+   188 sessions remaining:     2 occurrences  #
+   189 sessions remaining:     1 occurrences  
+   190 sessions remaining:     3 occurrences  #
+   191 sessions remaining:     2 occurrences  #
+   192 sessions remaining:     2 occurrences  #
+   193 sessions remaining:     4 occurrences  ##
+   195 sessions remaining:     3 occurrences  #
+   196 sessions remaining:     4 occurrences  ##
+   197 sessions remaining:     6 occurrences  ###
+   198 sessions remaining:     1 occurrences  
+   200 sessions remaining:     4 occurrences  ##
+   201 sessions remaining:     1 occurrences  
+   202 sessions remaining:     2 occurrences  #
+   204 sessions remaining:     2 occurrences  #
+   205 sessions remaining:     4 occurrences  ##
+   208 sessions remaining:     1 occurrences  
+   210 sessions remaining:     5 occurrences  ##
+   214 sessions remaining:     3 occurrences  #
+   215 sessions remaining:    13 occurrences  ######
+   218 sessions remaining:     1 occurrences  
+   220 sessions remaining:     3 occurrences  #
+   221 sessions remaining:     1 occurrences  
+   226 sessions remaining:     2 occurrences  #
+   227 sessions remaining:     1 occurrences  
+   228 sessions remaining:     1 occurrences  
+   229 sessions remaining:     1 occurrences  
+   230 sessions remaining:     2 occurrences  #
+   234 sessions remaining:     3 occurrences  #
+   236 sessions remaining:     2 occurrences  #
+   237 sessions remaining:     1 occurrences  
+   238 sessions remaining:     2 occurrences  #
+   239 sessions remaining:     1 occurrences  
+   240 sessions remaining:     3 occurrences  #
+   242 sessions remaining:     1 occurrences  
+   243 sessions remaining:     7 occurrences  ###
+   244 sessions remaining:     4 occurrences  ##
+   245 sessions remaining:     6 occurrences  ###
+   246 sessions remaining:     1 occurrences  
+   247 sessions remaining:     1 occurrences  
+   248 sessions remaining:     1 occurrences  
+   250 sessions remaining:     1 occurrences  
+   252 sessions remaining:     2 occurrences  #
+   254 sessions remaining:     1 occurrences  
+   255 sessions remaining:     2 occurrences  #
+   256 sessions remaining:    11 occurrences  #####
+   257 sessions remaining:     2 occurrences  #
+   259 sessions remaining:     1 occurrences  
+   260 sessions remaining:     8 occurrences  ####
+   262 sessions remaining:     6 occurrences  ###
+   263 sessions remaining:     5 occurrences  ##
+   265 sessions remaining:     1 occurrences  
+   267 sessions remaining:     2 occurrences  #
+   270 sessions remaining:     2 occurrences  #
+   271 sessions remaining:     2 occurrences  #
+   275 sessions remaining:     7 occurrences  ###
+   276 sessions remaining:     1 occurrences  
+   277 sessions remaining:     1 occurrences  
+   279 sessions remaining:     1 occurrences  
+   280 sessions remaining:     2 occurrences  #
+   281 sessions remaining:     2 occurrences  #
+   282 sessions remaining:     3 occurrences  #
+   283 sessions remaining:     2 occurrences  #
+   285 sessions remaining:     1 occurrences  
+   286 sessions remaining:     1 occurrences  
+   288 sessions remaining:     2 occurrences  #
+   290 sessions remaining:     5 occurrences  ##
+   291 sessions remaining:     2 occurrences  #
+   292 sessions remaining:     2 occurrences  #
+   294 sessions remaining:     4 occurrences  ##
+   295 sessions remaining:     1 occurrences  
+   296 sessions remaining:     4 occurrences  ##
+   299 sessions remaining:     2 occurrences  #
+   300 sessions remaining:    12 occurrences  ######
+   302 sessions remaining:     2 occurrences  #
+   304 sessions remaining:     3 occurrences  #
+   305 sessions remaining:     2 occurrences  #
+   309 sessions remaining:     2 occurrences  #
+   310 sessions remaining:     4 occurrences  ##
+   311 sessions remaining:     1 occurrences  
+   313 sessions remaining:     1 occurrences  
+   314 sessions remaining:     2 occurrences  #
+   315 sessions remaining:     2 occurrences  #
+   318 sessions remaining:     1 occurrences  
+   320 sessions remaining:     5 occurrences  ##
+   321 sessions remaining:     9 occurrences  ####
+   324 sessions remaining:     1 occurrences  
+   325 sessions remaining:     3 occurrences  #
+   328 sessions remaining:     5 occurrences  ##
+   329 sessions remaining:     1 occurrences  
+   330 sessions remaining:     9 occurrences  ####
+   331 sessions remaining:     1 occurrences  
+   332 sessions remaining:     2 occurrences  #
+   333 sessions remaining:     1 occurrences  
+   335 sessions remaining:     2 occurrences  #
+   336 sessions remaining:     1 occurrences  
+   337 sessions remaining:     1 occurrences  
+   340 sessions remaining:    23 occurrences  ###########
+   341 sessions remaining:     2 occurrences  #
+   343 sessions remaining:     2 occurrences  #
+   346 sessions remaining:     1 occurrences  
+   347 sessions remaining:     2 occurrences  #
+   348 sessions remaining:    12 occurrences  ######
+   349 sessions remaining:     4 occurrences  ##
+   350 sessions remaining:     2 occurrences  #
+   353 sessions remaining:     2 occurrences  #
+   356 sessions remaining:     1 occurrences  
+   357 sessions remaining:    26 occurrences  #############
+   358 sessions remaining:     1 occurrences  
+   359 sessions remaining:     2 occurrences  #
+   360 sessions remaining:     2 occurrences  #
+   362 sessions remaining:     3 occurrences  #
+   363 sessions remaining:     1 occurrences  
+   364 sessions remaining:     6 occurrences  ###
+   365 sessions remaining:    16 occurrences  ########
+   366 sessions remaining:     3 occurrences  #
+   368 sessions remaining:     3 occurrences  #
+   370 sessions remaining:     1 occurrences  
+   372 sessions remaining:     6 occurrences  ###
+   374 sessions remaining:     5 occurrences  ##
+   375 sessions remaining:     2 occurrences  #
+   377 sessions remaining:     1 occurrences  
+   378 sessions remaining:    15 occurrences  #######
+   379 sessions remaining:     1 occurrences  
+   380 sessions remaining:    11 occurrences  #####
+   381 sessions remaining:     4 occurrences  ##
+   383 sessions remaining:     1 occurrences  
+   384 sessions remaining:     3 occurrences  #
+   386 sessions remaining:     3 occurrences  #
+   389 sessions remaining:     3 occurrences  #
+   390 sessions remaining:     2 occurrences  #
+   391 sessions remaining:     4 occurrences  ##
+   392 sessions remaining:     4 occurrences  ##
+   394 sessions remaining:     2 occurrences  #
+   395 sessions remaining:     8 occurrences  ####
+   396 sessions remaining:     1 occurrences  
+   397 sessions remaining:     8 occurrences  ####
+   398 sessions remaining:     2 occurrences  #
+   399 sessions remaining:     1 occurrences  
+   400 sessions remaining:     3 occurrences  #
+   401 sessions remaining:     1 occurrences  
+   404 sessions remaining:     2 occurrences  #
+   405 sessions remaining:    13 occurrences  ######
+   406 sessions remaining:     2 occurrences  #
+   408 sessions remaining:     1 occurrences  
+   410 sessions remaining:    14 occurrences  #######
+   412 sessions remaining:     2 occurrences  #
+   413 sessions remaining:     2 occurrences  #
+   414 sessions remaining:     1 occurrences  
+   415 sessions remaining:     1 occurrences  
+   416 sessions remaining:     1 occurrences  
+   417 sessions remaining:     2 occurrences  #
+   420 sessions remaining:    10 occurrences  #####
+   424 sessions remaining:     1 occurrences  
+   425 sessions remaining:     3 occurrences  #
+   427 sessions remaining:     2 occurrences  #
+   428 sessions remaining:     2 occurrences  #
+   430 sessions remaining:     3 occurrences  #
+   432 sessions remaining:     1 occurrences  
+   435 sessions remaining:     1 occurrences  
+   436 sessions remaining:     2 occurrences  #
+   437 sessions remaining:     1 occurrences  
+   440 sessions remaining:     6 occurrences  ###
+   442 sessions remaining:     4 occurrences  ##
+   443 sessions remaining:     2 occurrences  #
+   444 sessions remaining:     1 occurrences  
+   446 sessions remaining:     1 occurrences  
+   449 sessions remaining:     1 occurrences  
+   450 sessions remaining:     4 occurrences  ##
+   451 sessions remaining:     1 occurrences  
+   455 sessions remaining:     1 occurrences  
+   456 sessions remaining:     1 occurrences  
+   457 sessions remaining:     1 occurrences  
+   458 sessions remaining:     1 occurrences  
+   460 sessions remaining:     3 occurrences  #
+   462 sessions remaining:     3 occurrences  #
+   464 sessions remaining:     1 occurrences  
+   465 sessions remaining:     2 occurrences  #
+   466 sessions remaining:     1 occurrences  
+   469 sessions remaining:     1 occurrences  
+   471 sessions remaining:     1 occurrences  
+   472 sessions remaining:     1 occurrences  
+   474 sessions remaining:     2 occurrences  #
+   475 sessions remaining:     3 occurrences  #
+   478 sessions remaining:     3 occurrences  #
+   479 sessions remaining:     6 occurrences  ###
+   480 sessions remaining:     1 occurrences  
+   481 sessions remaining:     2 occurrences  #
+   483 sessions remaining:     1 occurrences  
+   485 sessions remaining:     1 occurrences  
+   487 sessions remaining:     1 occurrences  
+   488 sessions remaining:     5 occurrences  ##
+   490 sessions remaining:     2 occurrences  #
+   492 sessions remaining:     1 occurrences  
+   495 sessions remaining:     1 occurrences  
+   496 sessions remaining:     2 occurrences  #
+   497 sessions remaining:     7 occurrences  ###
+   498 sessions remaining:     2 occurrences  #
+   500 sessions remaining:    69 occurrences  ##################################
+   501 sessions remaining:     1 occurrences  
+   502 sessions remaining:     3 occurrences  #
+   504 sessions remaining:     3 occurrences  #
+   505 sessions remaining:     1 occurrences  
+   510 sessions remaining:     2 occurrences  #
+   512 sessions remaining:     1 occurrences  
+   513 sessions remaining:     1 occurrences  
+   514 sessions remaining:     1 occurrences  
+   517 sessions remaining:     2 occurrences  #
+   518 sessions remaining:     2 occurrences  #
+   520 sessions remaining:     4 occurrences  ##
+   522 sessions remaining:     1 occurrences  
+   525 sessions remaining:     2 occurrences  #
+   528 sessions remaining:     4 occurrences  ##
+   530 sessions remaining:     8 occurrences  ####
+   532 sessions remaining:     1 occurrences  
+   534 sessions remaining:     1 occurrences  
+   535 sessions remaining:     3 occurrences  #
+   536 sessions remaining:     3 occurrences  #
+   537 sessions remaining:     1 occurrences  
+   540 sessions remaining:     3 occurrences  #
+   543 sessions remaining:     2 occurrences  #
+   545 sessions remaining:     4 occurrences  ##
+   546 sessions remaining:     2 occurrences  #
+   550 sessions remaining:     1 occurrences  
+   551 sessions remaining:     1 occurrences  
+   554 sessions remaining:     2 occurrences  #
+   555 sessions remaining:     2 occurrences  #
+   559 sessions remaining:     2 occurrences  #
+   560 sessions remaining:     1 occurrences  
+   563 sessions remaining:     2 occurrences  #
+   564 sessions remaining:     1 occurrences  
+   565 sessions remaining:     1 occurrences  
+   568 sessions remaining:     1 occurrences  
+   569 sessions remaining:     2 occurrences  #
+   570 sessions remaining:     4 occurrences  ##
+   572 sessions remaining:     2 occurrences  #
+   575 sessions remaining:     2 occurrences  #
+   576 sessions remaining:     3 occurrences  #
+   577 sessions remaining:     4 occurrences  ##
+   584 sessions remaining:     2 occurrences  #
+   587 sessions remaining:     1 occurrences  
+   590 sessions remaining:     4 occurrences  ##
+   591 sessions remaining:     2 occurrences  #
+   593 sessions remaining:     1 occurrences  
+   594 sessions remaining:     1 occurrences  
+   595 sessions remaining:     1 occurrences  
+   596 sessions remaining:     4 occurrences  ##
+   597 sessions remaining:     1 occurrences  
+   598 sessions remaining:     1 occurrences  
+   600 sessions remaining:     4 occurrences  ##
+   602 sessions remaining:     2 occurrences  #
+   604 sessions remaining:     1 occurrences  
+   605 sessions remaining:     2 occurrences  #
+   606 sessions remaining:     1 occurrences  
+   607 sessions remaining:     1 occurrences  
+   609 sessions remaining:     2 occurrences  #
+   610 sessions remaining:     3 occurrences  #
+   612 sessions remaining:     1 occurrences  
+   613 sessions remaining:     1 occurrences  
+   617 sessions remaining:     2 occurrences  #
+   620 sessions remaining:     3 occurrences  #
+   624 sessions remaining:     3 occurrences  #
+   626 sessions remaining:     2 occurrences  #
+   629 sessions remaining:     1 occurrences  
+   630 sessions remaining:    13 occurrences  ######
+   633 sessions remaining:     1 occurrences  
+   635 sessions remaining:     1 occurrences  
+   636 sessions remaining:     1 occurrences  
+   637 sessions remaining:     1 occurrences  
+   639 sessions remaining:     2 occurrences  #
+   640 sessions remaining:     3 occurrences  #
+   641 sessions remaining:     1 occurrences  
+   643 sessions remaining:     1 occurrences  
+   647 sessions remaining:     1 occurrences  
+   648 sessions remaining:    11 occurrences  #####
+   649 sessions remaining:     2 occurrences  #
+   657 sessions remaining:     2 occurrences  #
+   660 sessions remaining:     2 occurrences  #
+   661 sessions remaining:     1 occurrences  
+   662 sessions remaining:     1 occurrences  
+   663 sessions remaining:     2 occurrences  #
+   665 sessions remaining:    11 occurrences  #####
+   668 sessions remaining:     1 occurrences  
+   671 sessions remaining:     2 occurrences  #
+   672 sessions remaining:     1 occurrences  
+   674 sessions remaining:     3 occurrences  #
+   677 sessions remaining:     3 occurrences  #
+   678 sessions remaining:     2 occurrences  #
+   680 sessions remaining:     6 occurrences  ###
+   682 sessions remaining:     1 occurrences  
+   683 sessions remaining:     1 occurrences  
+   684 sessions remaining:     2 occurrences  #
+   685 sessions remaining:     1 occurrences  
+   686 sessions remaining:     1 occurrences  
+   690 sessions remaining:     2 occurrences  #
+   691 sessions remaining:     2 occurrences  #
+   692 sessions remaining:     1 occurrences  
+   693 sessions remaining:     1 occurrences  
+   694 sessions remaining:     1 occurrences  
+   695 sessions remaining:     1 occurrences  
+   696 sessions remaining:     1 occurrences  
+   697 sessions remaining:     2 occurrences  #
+   698 sessions remaining:     2 occurrences  #
+   700 sessions remaining:     2 occurrences  #
+   704 sessions remaining:     2 occurrences  #
+   705 sessions remaining:     1 occurrences  
+   706 sessions remaining:     2 occurrences  #
+   710 sessions remaining:     5 occurrences  ##
+   711 sessions remaining:     1 occurrences  
+   712 sessions remaining:     3 occurrences  #
+   714 sessions remaining:     2 occurrences  #
+   715 sessions remaining:     2 occurrences  #
+   716 sessions remaining:     4 occurrences  ##
+   718 sessions remaining:     2 occurrences  #
+   725 sessions remaining:     6 occurrences  ###
+   729 sessions remaining:     1 occurrences  
+   730 sessions remaining:     5 occurrences  ##
+   731 sessions remaining:     5 occurrences  ##
+   732 sessions remaining:     1 occurrences  
+   735 sessions remaining:     1 occurrences  
+   736 sessions remaining:     2 occurrences  #
+   737 sessions remaining:     3 occurrences  #
+   740 sessions remaining:     3 occurrences  #
+   744 sessions remaining:     4 occurrences  ##
+   745 sessions remaining:     1 occurrences  
+   750 sessions remaining:     2 occurrences  #
+   752 sessions remaining:     1 occurrences  
+   757 sessions remaining:     1 occurrences  
+   760 sessions remaining:     2 occurrences  #
+   765 sessions remaining:     5 occurrences  ##
+   768 sessions remaining:     1 occurrences  
+   769 sessions remaining:     1 occurrences  
+   775 sessions remaining:     1 occurrences  
+   776 sessions remaining:     2 occurrences  #
+   777 sessions remaining:     1 occurrences  
+   786 sessions remaining:     1 occurrences  
+   790 sessions remaining:     3 occurrences  #
+   791 sessions remaining:     1 occurrences  
+   793 sessions remaining:     2 occurrences  #
+   794 sessions remaining:     1 occurrences  
+   797 sessions remaining:     2 occurrences  #
+   798 sessions remaining:     1 occurrences  
+   800 sessions remaining:    62 occurrences  ###############################
+   804 sessions remaining:     1 occurrences  
+   810 sessions remaining:     1 occurrences  
+   812 sessions remaining:     1 occurrences  
+   814 sessions remaining:     1 occurrences  
+   815 sessions remaining:     1 occurrences  
+   818 sessions remaining:     1 occurrences  
+   820 sessions remaining:     2 occurrences  #
+   825 sessions remaining:     1 occurrences  
+   827 sessions remaining:     1 occurrences  
+   828 sessions remaining:     1 occurrences  
+   829 sessions remaining:     1 occurrences  
+   834 sessions remaining:     3 occurrences  #
+   837 sessions remaining:     1 occurrences  
+   839 sessions remaining:     1 occurrences  
+   840 sessions remaining:     3 occurrences  #
+   844 sessions remaining:     1 occurrences  
+   845 sessions remaining:     1 occurrences  
+   848 sessions remaining:     1 occurrences  
+   849 sessions remaining:     1 occurrences  
+   856 sessions remaining:     1 occurrences  
+   857 sessions remaining:     1 occurrences  
+   858 sessions remaining:     1 occurrences  
+   859 sessions remaining:     1 occurrences  
+   860 sessions remaining:     2 occurrences  #
+   865 sessions remaining:     5 occurrences  ##
+   867 sessions remaining:     1 occurrences  
+   868 sessions remaining:     1 occurrences  
+   871 sessions remaining:     2 occurrences  #
+   872 sessions remaining:     5 occurrences  ##
+   873 sessions remaining:     1 occurrences  
+   880 sessions remaining:     3 occurrences  #
+   884 sessions remaining:     1 occurrences  
+   888 sessions remaining:     2 occurrences  #
+   891 sessions remaining:     1 occurrences  
+   894 sessions remaining:     2 occurrences  #
+   895 sessions remaining:     1 occurrences  
+   900 sessions remaining:     3 occurrences  #
+   902 sessions remaining:     1 occurrences  
+   904 sessions remaining:     1 occurrences  
+   908 sessions remaining:     2 occurrences  #
+   910 sessions remaining:     2 occurrences  #
+   912 sessions remaining:     3 occurrences  #
+   917 sessions remaining:     1 occurrences  
+   920 sessions remaining:     3 occurrences  #
+   924 sessions remaining:     2 occurrences  #
+   925 sessions remaining:     4 occurrences  ##
+   926 sessions remaining:     2 occurrences  #
+   928 sessions remaining:     1 occurrences  
+   930 sessions remaining:     1 occurrences  
+   935 sessions remaining:     1 occurrences  
+   939 sessions remaining:     1 occurrences  
+   944 sessions remaining:     1 occurrences  
+   945 sessions remaining:     1 occurrences  
+   947 sessions remaining:     2 occurrences  #
+   950 sessions remaining:     3 occurrences  #
+   957 sessions remaining:     1 occurrences  
+   960 sessions remaining:     2 occurrences  #
+   962 sessions remaining:     1 occurrences  
+   969 sessions remaining:     1 occurrences  
+   971 sessions remaining:     2 occurrences  #
+   973 sessions remaining:     3 occurrences  #
+   979 sessions remaining:     1 occurrences  
+   980 sessions remaining:     2 occurrences  #
+   983 sessions remaining:     1 occurrences  
+   987 sessions remaining:     1 occurrences  
+   996 sessions remaining:     2 occurrences  #
+   997 sessions remaining:     1 occurrences  
+   998 sessions remaining:     1 occurrences  
+  1000 sessions remaining:    31 occurrences  ###############
+  1001 sessions remaining:     2 occurrences  #
+  1004 sessions remaining:     2 occurrences  #
+  1005 sessions remaining:     1 occurrences  
+  1008 sessions remaining:     3 occurrences  #
+  1010 sessions remaining:     1 occurrences  
+  1019 sessions remaining:     1 occurrences  
+  1020 sessions remaining:     1 occurrences  
+  1021 sessions remaining:     4 occurrences  ##
+  1030 sessions remaining:     1 occurrences  
+  1035 sessions remaining:     1 occurrences  
+  1037 sessions remaining:     1 occurrences  
+  1039 sessions remaining:     1 occurrences  
+  1041 sessions remaining:     2 occurrences  #
+  1048 sessions remaining:     1 occurrences  
+  1050 sessions remaining:     3 occurrences  #
+  1051 sessions remaining:     1 occurrences  
+  1055 sessions remaining:     1 occurrences  
+  1059 sessions remaining:     1 occurrences  
+  1063 sessions remaining:     2 occurrences  #
+  1068 sessions remaining:     2 occurrences  #
+  1071 sessions remaining:     2 occurrences  #
+  1075 sessions remaining:     1 occurrences  
+  1077 sessions remaining:     1 occurrences  
+  1080 sessions remaining:     1 occurrences  
+  1082 sessions remaining:     2 occurrences  #
+  1086 sessions remaining:     1 occurrences  
+  1093 sessions remaining:     1 occurrences  
+  1094 sessions remaining:     1 occurrences  
+  1095 sessions remaining:     1 occurrences  
+  1096 sessions remaining:     1 occurrences  
+  1100 sessions remaining:     4 occurrences  ##
+  1102 sessions remaining:     1 occurrences  
+  1106 sessions remaining:     1 occurrences  
+  1109 sessions remaining:     1 occurrences  
+  1110 sessions remaining:     3 occurrences  #
+  1115 sessions remaining:     2 occurrences  #
+  1117 sessions remaining:     4 occurrences  ##
+  1119 sessions remaining:     1 occurrences  
+  1120 sessions remaining:     1 occurrences  
+  1123 sessions remaining:     1 occurrences  
+  1128 sessions remaining:     3 occurrences  #
+  1130 sessions remaining:     2 occurrences  #
+  1136 sessions remaining:     1 occurrences  
+  1140 sessions remaining:     2 occurrences  #
+  1149 sessions remaining:     4 occurrences  ##
+  1153 sessions remaining:     1 occurrences  
+  1157 sessions remaining:     1 occurrences  
+  1169 sessions remaining:     2 occurrences  #
+  1170 sessions remaining:     3 occurrences  #
+  1174 sessions remaining:     1 occurrences  
+  1177 sessions remaining:     1 occurrences  
+  1179 sessions remaining:     2 occurrences  #
+  1182 sessions remaining:     1 occurrences  
+  1190 sessions remaining:     1 occurrences  
+  1194 sessions remaining:     1 occurrences  
+  1200 sessions remaining:     1 occurrences  
+  1202 sessions remaining:     1 occurrences  
+  1203 sessions remaining:     1 occurrences  
+  1207 sessions remaining:     1 occurrences  
+  1210 sessions remaining:     1 occurrences  
+  1214 sessions remaining:     3 occurrences  #
+  1220 sessions remaining:     1 occurrences  
+  1222 sessions remaining:     1 occurrences  
+  1228 sessions remaining:     6 occurrences  ###
+  1229 sessions remaining:     1 occurrences  
+  1230 sessions remaining:     1 occurrences  
+  1231 sessions remaining:     5 occurrences  ##
+  1232 sessions remaining:     1 occurrences  
+  1234 sessions remaining:     1 occurrences  
+  1235 sessions remaining:     1 occurrences  
+  1237 sessions remaining:     2 occurrences  #
+  1245 sessions remaining:     4 occurrences  ##
+  1248 sessions remaining:     2 occurrences  #
+  1253 sessions remaining:     6 occurrences  ###
+  1260 sessions remaining:     3 occurrences  #
+  1263 sessions remaining:     1 occurrences  
+  1271 sessions remaining:     1 occurrences  
+  1276 sessions remaining:     3 occurrences  #
+  1277 sessions remaining:     3 occurrences  #
+  1278 sessions remaining:     1 occurrences  
+  1279 sessions remaining:     1 occurrences  
+  1282 sessions remaining:     1 occurrences  
+  1284 sessions remaining:     1 occurrences  
+  1285 sessions remaining:     1 occurrences  
+  1290 sessions remaining:     4 occurrences  ##
+  1292 sessions remaining:     1 occurrences  
+  1296 sessions remaining:     3 occurrences  #
+  1300 sessions remaining:     1 occurrences  
+  1305 sessions remaining:     3 occurrences  #
+  1317 sessions remaining:     1 occurrences  
+  1330 sessions remaining:     2 occurrences  #
+  1339 sessions remaining:     1 occurrences  
+  1340 sessions remaining:     1 occurrences  
+  1342 sessions remaining:     1 occurrences  
+  1349 sessions remaining:     2 occurrences  #
+  1355 sessions remaining:     1 occurrences  
+  1357 sessions remaining:     5 occurrences  ##
+  1363 sessions remaining:     1 occurrences  
+  1364 sessions remaining:     2 occurrences  #
+  1365 sessions remaining:     9 occurrences  ####
+  1366 sessions remaining:     1 occurrences  
+  1370 sessions remaining:     2 occurrences  #
+  1372 sessions remaining:     4 occurrences  ##
+  1373 sessions remaining:     1 occurrences  
+  1380 sessions remaining:    28 occurrences  ##############
+  1387 sessions remaining:     1 occurrences  
+  1389 sessions remaining:     1 occurrences  
+  1390 sessions remaining:     1 occurrences  
+  1397 sessions remaining:     3 occurrences  #
+  1404 sessions remaining:     1 occurrences  
+  1405 sessions remaining:     1 occurrences  
+  1407 sessions remaining:     1 occurrences  
+  1411 sessions remaining:     1 occurrences  
+  1415 sessions remaining:     1 occurrences  
+  1420 sessions remaining:     1 occurrences  
+  1424 sessions remaining:     1 occurrences  
+  1436 sessions remaining:     1 occurrences  
+  1437 sessions remaining:     1 occurrences  
+  1445 sessions remaining:     2 occurrences  #
+  1458 sessions remaining:     1 occurrences  
+  1475 sessions remaining:     3 occurrences  #
+  1499 sessions remaining:     1 occurrences  
+  1500 sessions remaining:    69 occurrences  ##################################
+  1520 sessions remaining:     1 occurrences  
+  1532 sessions remaining:     2 occurrences  #
+  1541 sessions remaining:     2 occurrences  #
+  1548 sessions remaining:     1 occurrences  
+  1555 sessions remaining:     1 occurrences  
+  1575 sessions remaining:     1 occurrences  
+  1612 sessions remaining:     1 occurrences  
+  1617 sessions remaining:     1 occurrences  
+  1619 sessions remaining:     1 occurrences  
+  1620 sessions remaining:     1 occurrences  
+  1645 sessions remaining:     1 occurrences  
+  1659 sessions remaining:     1 occurrences  
+  1660 sessions remaining:     1 occurrences  
+  1668 sessions remaining:     1 occurrences  
+  1680 sessions remaining:     1 occurrences  
+  1689 sessions remaining:     1 occurrences  
+  1702 sessions remaining:     2 occurrences  #
+  1710 sessions remaining:     1 occurrences  
+  1715 sessions remaining:     1 occurrences  
+  1727 sessions remaining:     2 occurrences  #
+  1737 sessions remaining:     1 occurrences  
+  1740 sessions remaining:     1 occurrences  
+  1745 sessions remaining:     1 occurrences  
+  1760 sessions remaining:     3 occurrences  #
+  1769 sessions remaining:     1 occurrences  
+  1779 sessions remaining:     1 occurrences  
+  1780 sessions remaining:     1 occurrences  
+  1817 sessions remaining:     1 occurrences  
+  1830 sessions remaining:     1 occurrences  
+  1840 sessions remaining:     2 occurrences  #
+  1860 sessions remaining:     1 occurrences  
+  1872 sessions remaining:     2 occurrences  #
+  1880 sessions remaining:     2 occurrences  #
+  1907 sessions remaining:     1 occurrences  
+  1920 sessions remaining:     3 occurrences  #
+  1939 sessions remaining:     1 occurrences  
+  1940 sessions remaining:     1 occurrences  
+  1965 sessions remaining:     1 occurrences  
+  1980 sessions remaining:     1 occurrences  
+  2000 sessions remaining:     8 occurrences  ####
+  2010 sessions remaining:     1 occurrences  
+  2032 sessions remaining:     1 occurrences  
+  2086 sessions remaining:     1 occurrences  
+  2099 sessions remaining:     1 occurrences  
+  2100 sessions remaining:    12 occurrences  ######
+  2117 sessions remaining:     1 occurrences  
+  2202 sessions remaining:     1 occurrences  
+  2219 sessions remaining:     1 occurrences  
+  2259 sessions remaining:     1 occurrences  
+  2283 sessions remaining:     1 occurrences  
+  2375 sessions remaining:     1 occurrences  
+  2379 sessions remaining:     2 occurrences  #
+  2430 sessions remaining:     1 occurrences  
+  2500 sessions remaining:     1 occurrences  
+  2535 sessions remaining:     1 occurrences  
+  2539 sessions remaining:     1 occurrences  
+  2550 sessions remaining:     1 occurrences  
+  2640 sessions remaining:     1 occurrences  
+  2660 sessions remaining:     1 occurrences  
+  2699 sessions remaining:     1 occurrences  
+  2710 sessions remaining:     1 occurrences  
+  2760 sessions remaining:     1 occurrences  
+  2824 sessions remaining:     1 occurrences  
+  2840 sessions remaining:     1 occurrences  
+  2849 sessions remaining:     2 occurrences  #
+  2880 sessions remaining:     1 occurrences  
+  2904 sessions remaining:     2 occurrences  #
+  3000 sessions remaining:     2 occurrences  #
+  4660 sessions remaining:     1 occurrences  
+  5120 sessions remaining:     1 occurrences  
+  5300 sessions remaining:     1 occurrences  
+
+Highest session count seen per customer (proxy for original package):
+     1 max sessions:   36 customers  ####################################
+     2 max sessions:   48 customers  ################################################
+     3 max sessions:   37 customers  #####################################
+     4 max sessions:   33 customers  #################################
+     5 max sessions:   35 customers  ###################################
+     6 max sessions:   67 customers  ##################################################
+     7 max sessions:   77 customers  ##################################################
+     8 max sessions:   20 customers  ####################
+     9 max sessions:   21 customers  #####################
+    10 max sessions:   31 customers  ###############################
+    11 max sessions:   25 customers  #########################
+    12 max sessions:   57 customers  ##################################################
+    13 max sessions:   78 customers  ##################################################
+    14 max sessions:   13 customers  #############
+    15 max sessions:    9 customers  #########
+    16 max sessions:    2 customers  ##
+    17 max sessions:    2 customers  ##
+    18 max sessions:    3 customers  ###
+    19 max sessions:    5 customers  #####
+    20 max sessions:    3 customers  ###
+    21 max sessions:    4 customers  ####
+    22 max sessions:    4 customers  ####
+    24 max sessions:    4 customers  ####
+    25 max sessions:    7 customers  #######
+    26 max sessions:    5 customers  #####
+    27 max sessions:    2 customers  ##
+    28 max sessions:    7 customers  #######
+    29 max sessions:    6 customers  ######
+    30 max sessions:   19 customers  ###################
+    31 max sessions:    1 customers  #
+    38 max sessions:    1 customers  #
+    50 max sessions:    1 customers  #
+    95 max sessions:    1 customers  #
+   165 max sessions:    1 customers  #
+   172 max sessions:    2 customers  ##
+   183 max sessions:    2 customers  ##
+   191 max sessions:    1 customers  #
+   202 max sessions:    1 customers  #
+   210 max sessions:    2 customers  ##
+   262 max sessions:    1 customers  #
+   291 max sessions:    1 customers  #
+   300 max sessions:    1 customers  #
+   311 max sessions:    1 customers  #
+   320 max sessions:    1 customers  #
+   321 max sessions:    2 customers  ##
+   324 max sessions:    1 customers  #
+   330 max sessions:    3 customers  ###
+   333 max sessions:    1 customers  #
+   340 max sessions:    2 customers  ##
+   348 max sessions:    2 customers  ##
+   357 max sessions:    8 customers  ########
+   364 max sessions:    3 customers  ###
+   365 max sessions:    9 customers  #########
+   372 max sessions:    2 customers  ##
+   374 max sessions:    2 customers  ##
+   378 max sessions:    4 customers  ####
+   380 max sessions:    5 customers  #####
+   381 max sessions:    2 customers  ##
+   384 max sessions:    1 customers  #
+   386 max sessions:    1 customers  #
+   389 max sessions:    1 customers  #
+   391 max sessions:    1 customers  #
+   392 max sessions:    1 customers  #
+   397 max sessions:    1 customers  #
+   398 max sessions:    1 customers  #
+   404 max sessions:    1 customers  #
+   405 max sessions:    2 customers  ##
+   410 max sessions:    5 customers  #####
+   415 max sessions:    1 customers  #
+   420 max sessions:    5 customers  #####
+   428 max sessions:    1 customers  #
+   430 max sessions:    1 customers  #
+   500 max sessions:   19 customers  ###################
+   505 max sessions:    1 customers  #
+   518 max sessions:    1 customers  #
+   520 max sessions:    1 customers  #
+   528 max sessions:    1 customers  #
+   532 max sessions:    1 customers  #
+   540 max sessions:    1 customers  #
+   587 max sessions:    1 customers  #
+   590 max sessions:    1 customers  #
+   595 max sessions:    1 customers  #
+   597 max sessions:    1 customers  #
+   600 max sessions:    2 customers  ##
+   624 max sessions:    1 customers  #
+   630 max sessions:    2 customers  ##
+   648 max sessions:    3 customers  ###
+   665 max sessions:    2 customers  ##
+   674 max sessions:    2 customers  ##
+   680 max sessions:    1 customers  #
+   682 max sessions:    1 customers  #
+   683 max sessions:    1 customers  #
+   684 max sessions:    1 customers  #
+   691 max sessions:    1 customers  #
+   694 max sessions:    1 customers  #
+   696 max sessions:    1 customers  #
+   697 max sessions:    1 customers  #
+   704 max sessions:    1 customers  #
+   706 max sessions:    1 customers  #
+   710 max sessions:    1 customers  #
+   750 max sessions:    1 customers  #
+   800 max sessions:    6 customers  ######
+   840 max sessions:    1 customers  #
+   848 max sessions:    1 customers  #
+   849 max sessions:    1 customers  #
+   865 max sessions:    4 customers  ####
+   910 max sessions:    2 customers  ##
+   920 max sessions:    1 customers  #
+   924 max sessions:    1 customers  #
+   947 max sessions:    1 customers  #
+  1000 max sessions:    6 customers  ######
+  1048 max sessions:    1 customers  #
+  1110 max sessions:    1 customers  #
+  1182 max sessions:    1 customers  #
+  1228 max sessions:    2 customers  ##
+  1245 max sessions:    1 customers  #
+  1248 max sessions:    1 customers  #
+  1253 max sessions:    1 customers  #
+  1278 max sessions:    1 customers  #
+  1342 max sessions:    1 customers  #
+  1357 max sessions:    1 customers  #
+  1364 max sessions:    1 customers  #
+  1365 max sessions:    1 customers  #
+  1380 max sessions:    2 customers  ##
+  1390 max sessions:    1 customers  #
+  1397 max sessions:    1 customers  #
+  1475 max sessions:    1 customers  #
+  1500 max sessions:   10 customers  ##########
+  1920 max sessions:    1 customers  #
+  2086 max sessions:    1 customers  #
+  2100 max sessions:    2 customers  ##
+  2202 max sessions:    1 customers  #
+  2824 max sessions:    1 customers  #
+  2840 max sessions:    1 customers  #
+  2849 max sessions:    1 customers  #
+  3000 max sessions:    1 customers  #
+
+================================================================================
+CREDIT ANALYSIS
+================================================================================
+
+Total payment entries: 10529
+
+--- 2a. Unique payment values containing 'credit' ---
+Total credit payment entries: 1373
+Distinct credit payment values: 251
+   114x  credit-135
+   111x  credit-120
+    77x  credit-151.2
+    62x  credit-80
+    59x  credit-127.5
+    51x  credit-90
+    49x  credit-134.4
+    44x  credit-142.5
+    39x  credit-142.8
+    35x  credit-159.6
+    30x  credit-101.25
+    28x  credit-160
+    28x  credit-95
+    25x  credit-115.2
+    22x  credit-180
+    21x  credit-170
+    21x  credit-121.6
+    18x  credit -160
+    18x  credit-102.4
+    16x  credit-113.4
+    14x  credit-85
+    14x  credit-95.62
+    14x  credit-178.6
+    13x  credit -120
+    12x  credit -135
+    11x  credit:-102.4
+    11x  credit-75
+    10x  credit-169.2
+     9x  credit-$85
+     9x  credit-60
+     9x  credit- 135
+     8x  credit-$120
+     8x  credit-107.1
+     8x  credit-182.4
+     7x  credit -134.4
+     7x  credit-100.8
+     7x  credit -142.5
+     6x  credit-$180
+     5x  credit -$100
+     5x  credit -101.25
+
+--- 2b. Credit dollar amounts ---
+Total credit entries with extractable amounts: 1315
+Distinct amounts: [6.8, 9.0, 16.0, 19.15, 20.0, 25.65, 30.4, 34.2, 36.1, 37.5, 45.0, 47.7, 50.0, 56.25, 60.0, 64.0, 67.5, 71.25, 72.0, 75.0, 76.8, 79.2, 80.0, 84.0, 84.15, 85.0, 86.4, 89.1, 90.0, 94.0, 94.4, 95.0, 95.2, 95.6, 95.62, 97.92, 99.0, 100.0, 100.8, 101.0, 101.15, 101.25, 102.4, 104.1, 106.8, 106.87, 107.1, 107.25, 108.0, 108.8, 110.0, 110.4, 112.5, 113.4, 114.0, 115.2, 117.0, 117.3, 118.4, 119.7, 119.85, 120.0, 121.6, 125.8, 126.0, 126.9, 127.5, 133.0, 133.2, 133.95, 134.0, 134.4, 135.0, 136.0, 138.0, 140.6, 141.5, 141.6, 142.4, 142.5, 142.8, 144.5, 150.1, 150.4, 151.2, 152.0, 153.0, 159.5, 159.6, 160.0, 160.2, 169.1, 169.2, 170.0, 176.0, 178.6, 178.9, 180.0, 182.4, 187.2, 190.0, 193.8, 195.7, 198.0, 209.0, 230.4, 255.0, 319.2, 331.5, 351.0, 390.0, 460.0]
+
+Amount distribution:
+  $    6.80:    3x  ###
+  $    9.00:    2x  ##
+  $   16.00:    2x  ##
+  $   19.15:    1x  #
+  $   20.00:    4x  ####
+  $   25.65:    1x  #
+  $   30.40:    2x  ##
+  $   34.20:    3x  ###
+  $   36.10:    1x  #
+  $   37.50:    1x  #
+  $   45.00:    1x  #
+  $   47.70:    1x  #
+  $   50.00:    2x  ##
+  $   56.25:    2x  ##
+  $   60.00:    9x  #########
+  $   64.00:    6x  ######
+  $   67.50:    7x  #######
+  $   71.25:    1x  #
+  $   72.00:    1x  #
+  $   75.00:   16x  ################
+  $   76.80:    3x  ###
+  $   79.20:    4x  ####
+  $   80.00:   72x  ##################################################
+  $   84.00:    6x  ######
+  $   84.15:    1x  #
+  $   85.00:   24x  ########################
+  $   86.40:    4x  ####
+  $   89.10:    5x  #####
+  $   90.00:   55x  ##################################################
+  $   94.00:    2x  ##
+  $   94.40:    1x  #
+  $   95.00:   33x  #################################
+  $   95.20:    1x  #
+  $   95.60:    3x  ###
+  $   95.62:   16x  ################
+  $   97.92:    1x  #
+  $   99.00:    1x  #
+  $  100.00:   12x  ############
+  $  100.80:    9x  #########
+  $  101.00:    3x  ###
+  $  101.15:    1x  #
+  $  101.25:   40x  ########################################
+  $  102.40:   24x  ########################
+  $  104.10:    1x  #
+  $  106.80:    2x  ##
+  $  106.87:    2x  ##
+  $  107.10:    8x  ########
+  $  107.25:    1x  #
+  $  108.00:    1x  #
+  $  108.80:    2x  ##
+  $  110.00:    1x  #
+  $  110.40:    2x  ##
+  $  112.50:    1x  #
+  $  113.40:   17x  #################
+  $  114.00:    2x  ##
+  $  115.20:   29x  #############################
+  $  117.00:    3x  ###
+  $  117.30:    1x  #
+  $  118.40:    1x  #
+  $  119.70:    1x  #
+  $  119.85:    1x  #
+  $  120.00:  138x  ##################################################
+  $  121.60:   25x  #########################
+  $  125.80:    2x  ##
+  $  126.00:    2x  ##
+  $  126.90:    2x  ##
+  $  127.50:   67x  ##################################################
+  $  133.00:    1x  #
+  $  133.20:    1x  #
+  $  133.95:    1x  #
+  $  134.00:    1x  #
+  $  134.40:   62x  ##################################################
+  $  135.00:  142x  ##################################################
+  $  136.00:    3x  ###
+  $  138.00:    2x  ##
+  $  140.60:    2x  ##
+  $  141.50:    1x  #
+  $  141.60:    1x  #
+  $  142.40:    1x  #
+  $  142.50:   52x  ##################################################
+  $  142.80:   44x  ############################################
+  $  144.50:    2x  ##
+  $  150.10:    1x  #
+  $  150.40:    4x  ####
+  $  151.20:   85x  ##################################################
+  $  152.00:    1x  #
+  $  153.00:    2x  ##
+  $  159.50:    3x  ###
+  $  159.60:   37x  #####################################
+  $  160.00:   50x  ##################################################
+  $  160.20:    1x  #
+  $  169.10:    1x  #
+  $  169.20:   18x  ##################
+  $  170.00:   22x  ######################
+  $  176.00:    1x  #
+  $  178.60:   14x  ##############
+  $  178.90:    1x  #
+  $  180.00:   32x  ################################
+  $  182.40:    8x  ########
+  $  187.20:    1x  #
+  $  190.00:    2x  ##
+  $  193.80:    1x  #
+  $  195.70:    1x  #
+  $  198.00:    1x  #
+  $  209.00:    1x  #
+  $  230.40:    1x  #
+  $  255.00:    1x  #
+  $  319.20:    4x  ####
+  $  331.50:    3x  ###
+  $  351.00:    1x  #
+  $  390.00:    1x  #
+  $  460.00:    1x  #
+
+  Min credit amount: $6.80
+  Max credit amount: $460.00
+  Mean credit amount: $125.13
+  Median credit amount: $127.50
+
+--- 2c. Payment method breakdown ---
+Category                         Count       %
+------------------------------  ------  ------
+  Package                         5959   56.6%
+  Credit                          1373   13.0%
+  Credit Card (one-time)          1012    9.6%
+  NETS                             982    9.3%
+  Other (influencer)               351    3.3%
+  Policy note (header row)         250    2.4%
+  Target (header row)              129    1.2%
+  Other (rectify)                  111    1.1%
+  PayNow                            83    0.8%
+  Atome (BNPL)                      57    0.5%
+  Other (waived)                    38    0.4%
+  Other (redo)                      35    0.3%
+  Cash                              20    0.2%
+  FOC/Free                          13    0.1%
+  Other (na)                         6    0.1%
+  Other (pkg 90025066)               4    0.0%
+  Empty/Nil                          4    0.0%
+  Other (pacakage)                   4    0.0%
+  Other (packge)                     4    0.0%
+  Other (cc/convert)                 4    0.0%
+  Other (rectify/7days)              3    0.0%
+  Other (pkg 98164510)               3    0.0%
+  Other (rectify drop alot)          3    0.0%
+  Other (retify)                     3    0.0%
+  Other (complain)                   3    0.0%
+  Other (using 98223173)             2    0.0%
+  Other (paylah)                     2    0.0%
+  Other (pkg 97777523)               2    0.0%
+  Other (recitfy)                    2    0.0%
+  Other (-79.2)                      2    0.0%
+  Other (pkg97808811/21days)         2    0.0%
+  Other (havent deduct)              2    0.0%
+  Other (rectify/ 7 days)            2    0.0%
+  Other (balance 500)                1    0.0%
+  Other (98731666 's pkg)            1    0.0%
+  Other (paid 11/12/2023)            1    0.0%
+  Other (trail 26/12/23)             1    0.0%
+  Other (pkg 88220100‬)              1    0.0%
+  Other (paylah 22/1/24)             1    0.0%
+  Other (paid alacarte on 19/2/24)       1    0.0%
+  Other (paylay 27/1/24)             1    0.0%
+  Other (paid on trial day $101.25)       1    0.0%
+  Other (opening day)                1    0.0%
+  Other (influencer's guest)         1    0.0%
+  Other (pkg97777523)                1    0.0%
+  Other (paid)                       1    0.0%
+  Other (no deduct.)                 1    0.0%
+  Other (pkg 91876755 /7days)        1    0.0%
+  Other (pkg 98164510 /21days)       1    0.0%
+  Other (pkg 94874552)               1    0.0%
+  Other (waive)                      1    0.0%
+  Other (rectify again)              1    0.0%
+  Other (rectification)              1    0.0%
+  Other (f)                          1    0.0%
+  Other (waived/21days)              1    0.0%
+  Other (pkg 90686754)               1    0.0%
+  Other (pkg 81139732)               1    0.0%
+  Other (11)                         1    0.0%
+  Other (pkg 90686754/21days)        1    0.0%
+  Other (net)                        1    0.0%
+  Other (pkg 97577464)               1    0.0%
+  Other (pkg 92227944)               1    0.0%
+  Other (pkg 91876755)               1    0.0%
+  Other (pkg96708100)                1    0.0%
+  Other (pkg 91876755/7days)         1    0.0%
+  Other (pkg 90025066/21)            1    0.0%
+  Other (-136)                       1    0.0%
+  Other (cc/discount)                1    0.0%
+  Other (-120)                       1    0.0%
+  Other (??)                         1    0.0%
+  Other (pacakge/7 days)             1    0.0%
+  Other (pkg 91180629)               1    0.0%
+  Other (rectify drop a lot)         1    0.0%
+  Other (pay to yp)                  1    0.0%
+  Other (l4u)                        1    0.0%
+  Other (cc/ 10% off)                1    0.0%
+  Other (void)                       1    0.0%
+  Other (cc/top up)                  1    0.0%
+  Other (ntes)                       1    0.0%
+  Other (haven deduct)               1    0.0%
+  Other (rectify/ add more)          1    0.0%
+  Other (pacjage)                    1    0.0%
+  Other (bank transfer)              1    0.0%
+  Other (add more)                   1    0.0%
+  Other (pacakge)                    1    0.0%
+  Other (no more)                    1    0.0%
+  Other (half payment/cc)            1    0.0%
+  Other (cc/ convert)                1    0.0%
+  Other (waived/redo)                1    0.0%
+  Other (not paid)                   1    0.0%
+  Other (cc/half payment)            1    0.0%
+  Other (collab)                     1    0.0%
+
+  Total real payment entries (excl headers/empty): 10146
+
+  'Other' payment values breakdown:
+     351x  Other (influencer)
+     111x  Other (rectify)
+      38x  Other (waived)
+      35x  Other (redo)
+       6x  Other (na)
+       4x  Other (pkg 90025066)
+       4x  Other (pacakage)
+       4x  Other (packge)
+       4x  Other (cc/convert)
+       3x  Other (rectify/7days)
+       3x  Other (pkg 98164510)
+       3x  Other (rectify drop alot)
+       3x  Other (retify)
+       3x  Other (complain)
+       2x  Other (using 98223173)
+       2x  Other (paylah)
+       2x  Other (pkg 97777523)
+       2x  Other (recitfy)
+       2x  Other (-79.2)
+       2x  Other (pkg97808811/21days)
+
+================================================================================
+PACKAGE SIZE SUMMARY
+================================================================================
+
+--- 3a. All distinct package sizes ---
+ Base  Bonus  Total Sessions       Display   Count
+-----  -----  --------------  ------------  ------
+    2      0               2             2      44
+    1      1               2           1+1       3
+    3      0               3             3      38
+    3      1               4           3+1      52
+    4      0               4             4       3
+    5      0               5             5      20
+    4      1               5           4+1       5
+    5      1               6           5+1      34
+    6      0               6             6      45
+    6      1               7           6+1     842
+    5      2               7           5+2      14
+    3      4               7           3+4       1
+    7      1               8           7+1      23
+    6      2               8           6+2      29
+    7      2               9           7+2      29
+    7      3              10           7+3      30
+   10      0              10            10      32
+   10      1              11          10+1      29
+   10      2              12          10+2      28
+   10      3              13          10+3     890
+   11      2              13          11+2      13
+   12      1              13          12+1       3
+   10      4              14          10+4     151
+   13      1              14          13+1       9
+   14      0              14            14       1
+    8      6              14           8+6       6
+   10      5              15          10+5      24
+   15      0              15            15      64
+   12      3              15          12+3      13
+   13      2              15          13+2      24
+   20      0              20            20       4
+   15      7              22          15+7       1
+   20      3              23          20+3      13
+   24      0              24            24       4
+   20      5              25          20+5       3
+   20     10              30         20+10     255
+ 1000     10            1010       1000+10       1
+
+--- 3b. Summary statistics ---
+  Smallest package offered: 2 sessions
+  Largest package offered:  1010 sessions
+  Most common total size:   13 sessions (906 occurrences)
+  Average package size:     12.3 sessions
+  Median package size:      13 sessions
+
+  Package total session distribution:
+      2 total sessions:   47 packages  ###############################################
+      3 total sessions:   38 packages  ######################################
+      4 total sessions:   55 packages  #######################################################
+      5 total sessions:   25 packages  #########################
+      6 total sessions:   79 packages  ############################################################
+      7 total sessions:  857 packages  ############################################################
+      8 total sessions:   52 packages  ####################################################
+      9 total sessions:   29 packages  #############################
+     10 total sessions:   62 packages  ############################################################
+     11 total sessions:   29 packages  #############################
+     12 total sessions:   28 packages  ############################
+     13 total sessions:  906 packages  ############################################################
+     14 total sessions:  167 packages  ############################################################
+     15 total sessions:  125 packages  ############################################################
+     20 total sessions:    4 packages  ####
+     22 total sessions:    1 packages  #
+     23 total sessions:   13 packages  #############
+     24 total sessions:    4 packages  ####
+     25 total sessions:    3 packages  ###
+     30 total sessions:  255 packages  ############################################################
+    1010 total sessions:    1 packages  #
+
+================================================================================
+RENEWAL ALERT THRESHOLD ANALYSIS
+================================================================================
+
+--- 4a. Sessions remaining when customers renew (buy new package) ---
+Total renewal events found: 2280
+Renewal events with numeric current-sessions: 2074
+
+Sessions remaining at time of renewal:
+     0 sessions left:  388 renewals  ##################################################
+     1 sessions left:  391 renewals  ##################################################
+     2 sessions left:  344 renewals  ##################################################
+     3 sessions left:  229 renewals  ##################################################
+     4 sessions left:  124 renewals  ##################################################
+     5 sessions left:   65 renewals  ##################################################
+     6 sessions left:   31 renewals  ###############################
+     7 sessions left:   30 renewals  ##############################
+     8 sessions left:   18 renewals  ##################
+     9 sessions left:   28 renewals  ############################
+    10 sessions left:   19 renewals  ###################
+    11 sessions left:   16 renewals  ################
+    12 sessions left:   13 renewals  #############
+    13 sessions left:    7 renewals  #######
+    14 sessions left:    4 renewals  ####
+    15 sessions left:    3 renewals  ###
+    16 sessions left:    3 renewals  ###
+    17 sessions left:    6 renewals  ######
+    18 sessions left:    4 renewals  ####
+    19 sessions left:    5 renewals  #####
+    20 sessions left:    8 renewals  ########
+    21 sessions left:   12 renewals  ############
+    22 sessions left:    6 renewals  ######
+    23 sessions left:    6 renewals  ######
+    24 sessions left:    8 renewals  ########
+    25 sessions left:    2 renewals  ##
+    26 sessions left:    5 renewals  #####
+    27 sessions left:    2 renewals  ##
+    28 sessions left:    4 renewals  ####
+    30 sessions left:    3 renewals  ###
+    34 sessions left:    1 renewals  #
+    35 sessions left:    1 renewals  #
+    40 sessions left:    2 renewals  ##
+    41 sessions left:    1 renewals  #
+    42 sessions left:    2 renewals  ##
+    44 sessions left:    1 renewals  #
+    45 sessions left:    1 renewals  #
+    46 sessions left:    1 renewals  #
+    48 sessions left:    1 renewals  #
+    50 sessions left:    2 renewals  ##
+    56 sessions left:    1 renewals  #
+    59 sessions left:    2 renewals  ##
+    61 sessions left:    1 renewals  #
+    63 sessions left:    1 renewals  #
+    64 sessions left:    3 renewals  ###
+    65 sessions left:    2 renewals  ##
+    70 sessions left:    2 renewals  ##
+    71 sessions left:    2 renewals  ##
+    72 sessions left:    2 renewals  ##
+    73 sessions left:    2 renewals  ##
+    75 sessions left:    2 renewals  ##
+    76 sessions left:    2 renewals  ##
+    77 sessions left:    1 renewals  #
+    78 sessions left:    1 renewals  #
+    83 sessions left:    1 renewals  #
+    88 sessions left:    1 renewals  #
+    91 sessions left:    1 renewals  #
+    92 sessions left:    1 renewals  #
+    94 sessions left:    1 renewals  #
+    95 sessions left:    4 renewals  ####
+    97 sessions left:    2 renewals  ##
+   100 sessions left:    1 renewals  #
+   101 sessions left:    1 renewals  #
+   102 sessions left:    1 renewals  #
+   103 sessions left:    2 renewals  ##
+   108 sessions left:    6 renewals  ######
+   110 sessions left:    1 renewals  #
+   112 sessions left:    1 renewals  #
+   113 sessions left:    1 renewals  #
+   114 sessions left:    1 renewals  #
+   119 sessions left:    2 renewals  ##
+   120 sessions left:    2 renewals  ##
+   125 sessions left:    1 renewals  #
+   129 sessions left:    2 renewals  ##
+   130 sessions left:    2 renewals  ##
+   134 sessions left:    1 renewals  #
+   135 sessions left:    2 renewals  ##
+   136 sessions left:    1 renewals  #
+   140 sessions left:    1 renewals  #
+   143 sessions left:    1 renewals  #
+   153 sessions left:    1 renewals  #
+   156 sessions left:    1 renewals  #
+   157 sessions left:    1 renewals  #
+   159 sessions left:    2 renewals  ##
+   165 sessions left:    1 renewals  #
+   166 sessions left:    1 renewals  #
+   169 sessions left:    2 renewals  ##
+   170 sessions left:    1 renewals  #
+   172 sessions left:    1 renewals  #
+   177 sessions left:    2 renewals  ##
+   180 sessions left:    4 renewals  ####
+   185 sessions left:    2 renewals  ##
+   189 sessions left:    1 renewals  #
+   190 sessions left:    2 renewals  ##
+   191 sessions left:    1 renewals  #
+   193 sessions left:    3 renewals  ###
+   195 sessions left:    2 renewals  ##
+   196 sessions left:    2 renewals  ##
+   197 sessions left:    2 renewals  ##
+   198 sessions left:    1 renewals  #
+   200 sessions left:    2 renewals  ##
+   201 sessions left:    1 renewals  #
+   202 sessions left:    1 renewals  #
+   208 sessions left:    1 renewals  #
+   210 sessions left:    1 renewals  #
+   215 sessions left:    2 renewals  ##
+   218 sessions left:    1 renewals  #
+   226 sessions left:    1 renewals  #
+   228 sessions left:    1 renewals  #
+   234 sessions left:    2 renewals  ##
+   236 sessions left:    1 renewals  #
+   240 sessions left:    1 renewals  #
+   242 sessions left:    1 renewals  #
+   243 sessions left:    2 renewals  ##
+   244 sessions left:    1 renewals  #
+   245 sessions left:    2 renewals  ##
+   252 sessions left:    1 renewals  #
+   254 sessions left:    1 renewals  #
+   255 sessions left:    2 renewals  ##
+   256 sessions left:    1 renewals  #
+   257 sessions left:    1 renewals  #
+   260 sessions left:    4 renewals  ####
+   262 sessions left:    1 renewals  #
+   263 sessions left:    1 renewals  #
+   267 sessions left:    1 renewals  #
+   270 sessions left:    2 renewals  ##
+   276 sessions left:    1 renewals  #
+   279 sessions left:    1 renewals  #
+   281 sessions left:    1 renewals  #
+   290 sessions left:    2 renewals  ##
+   294 sessions left:    3 renewals  ###
+   296 sessions left:    2 renewals  ##
+   300 sessions left:    1 renewals  #
+   318 sessions left:    1 renewals  #
+   328 sessions left:    3 renewals  ###
+   329 sessions left:    1 renewals  #
+   330 sessions left:    3 renewals  ###
+   335 sessions left:    1 renewals  #
+   336 sessions left:    1 renewals  #
+   348 sessions left:    3 renewals  ###
+   357 sessions left:    1 renewals  #
+   365 sessions left:    1 renewals  #
+   368 sessions left:    2 renewals  ##
+   372 sessions left:    2 renewals  ##
+   375 sessions left:    1 renewals  #
+   378 sessions left:    2 renewals  ##
+   381 sessions left:    1 renewals  #
+   391 sessions left:    2 renewals  ##
+   395 sessions left:    2 renewals  ##
+   406 sessions left:    2 renewals  ##
+   408 sessions left:    1 renewals  #
+   410 sessions left:    2 renewals  ##
+   413 sessions left:    1 renewals  #
+   417 sessions left:    1 renewals  #
+   428 sessions left:    2 renewals  ##
+   442 sessions left:    1 renewals  #
+   450 sessions left:    3 renewals  ###
+   455 sessions left:    1 renewals  #
+   460 sessions left:    2 renewals  ##
+   462 sessions left:    1 renewals  #
+   469 sessions left:    1 renewals  #
+   474 sessions left:    2 renewals  ##
+   483 sessions left:    1 renewals  #
+   497 sessions left:    1 renewals  #
+   536 sessions left:    1 renewals  #
+   540 sessions left:    1 renewals  #
+   555 sessions left:    1 renewals  #
+   572 sessions left:    2 renewals  ##
+   575 sessions left:    1 renewals  #
+   577 sessions left:    2 renewals  ##
+   595 sessions left:    1 renewals  #
+   609 sessions left:    2 renewals  ##
+   668 sessions left:    1 renewals  #
+   674 sessions left:    1 renewals  #
+   677 sessions left:    1 renewals  #
+   690 sessions left:    1 renewals  #
+   695 sessions left:    1 renewals  #
+   712 sessions left:    1 renewals  #
+   744 sessions left:    4 renewals  ####
+   797 sessions left:    1 renewals  #
+   798 sessions left:    1 renewals  #
+   800 sessions left:    2 renewals  ##
+   804 sessions left:    1 renewals  #
+   812 sessions left:    1 renewals  #
+   815 sessions left:    1 renewals  #
+   825 sessions left:    1 renewals  #
+   857 sessions left:    1 renewals  #
+   860 sessions left:    1 renewals  #
+   894 sessions left:    1 renewals  #
+   908 sessions left:    1 renewals  #
+   935 sessions left:    1 renewals  #
+   950 sessions left:    1 renewals  #
+   957 sessions left:    1 renewals  #
+   960 sessions left:    1 renewals  #
+   971 sessions left:    1 renewals  #
+   973 sessions left:    2 renewals  ##
+  1000 sessions left:    1 renewals  #
+  1008 sessions left:    2 renewals  ##
+  1019 sessions left:    1 renewals  #
+  1021 sessions left:    1 renewals  #
+  1041 sessions left:    2 renewals  ##
+  1055 sessions left:    1 renewals  #
+  1077 sessions left:    1 renewals  #
+  1095 sessions left:    1 renewals  #
+  1115 sessions left:    1 renewals  #
+  1117 sessions left:    3 renewals  ###
+  1128 sessions left:    3 renewals  ###
+  1149 sessions left:    1 renewals  #
+  1169 sessions left:    2 renewals  ##
+  1179 sessions left:    2 renewals  ##
+  1228 sessions left:    2 renewals  ##
+  1230 sessions left:    1 renewals  #
+  1235 sessions left:    1 renewals  #
+  1248 sessions left:    2 renewals  ##
+  1253 sessions left:    4 renewals  ####
+  1296 sessions left:    2 renewals  ##
+  1339 sessions left:    1 renewals  #
+  1355 sessions left:    1 renewals  #
+  1365 sessions left:    1 renewals  #
+  1380 sessions left:    1 renewals  #
+  1424 sessions left:    1 renewals  #
+  1475 sessions left:    1 renewals  #
+  1659 sessions left:    1 renewals  #
+  1880 sessions left:    1 renewals  #
+  2550 sessions left:    1 renewals  #
+
+  (Considering only positive values)
+  Min sessions at renewal:    1
+  Max sessions at renewal:    2550
+  Mean sessions at renewal:   79.1
+  Median sessions at renewal: 3
+  25th percentile:             2
+  50th percentile:             3
+  75th percentile:             10
+  90th percentile:             228
+
+--- 4b. Customers with low session counts (potential renewal targets) ---
+Customers with 0-5 sessions remaining (most recent record):
+     0 sessions left:  111 customers  ##################################################
+     1 sessions left:   83 customers  ##################################################
+     2 sessions left:   82 customers  ##################################################
+     3 sessions left:   70 customers  ##################################################
+     4 sessions left:   56 customers  ##################################################
+     5 sessions left:   53 customers  ##################################################
+
+  Total customers with <= 3 sessions: 346
+  Total customers with <= 2 sessions: 276
+  Total customers with <= 1 session:  194
+  Total customers with 0 sessions:    111
+
+================================================================================
+DONE
+================================================================================

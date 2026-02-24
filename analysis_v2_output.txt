@@ -1,0 +1,1034 @@
+Total rows loaded: 12124 from 25 sheets
+
+======================================================================
+1. PACKAGE ANALYSIS
+======================================================================
+
+--- Sessions Remaining (numeric values in 'After today (Current)') ---
+Integer session values seen: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 38, 40, 41, 42, 43, 44, 45, 48, 50, 56, 61, 65, 70, 84, 86, 93, 95, 100, 101, 104, 107, 108, 110, 120, 125, 129, 130, 134, 136, 140, 160, 165, 170, 180, 183, 184, 188, 190, 192, 196, 200, 204, 205, 210, 215, 220, 227, 230, 239, 240, 243, 244, 245, 260, 262, 265, 267, 270, 275, 276, 280, 286, 288, 290, 291, 294, 296, 300, 305, 309, 310, 311, 315, 320, 324, 325, 328, 330, 331, 335, 336, 340, 347, 348, 350, 360, 364, 365, 368, 370, 374, 375, 380, 386, 390, 395, 400, 401, 405, 406, 410, 414, 415, 416, 420, 425, 430, 435, 436, 440, 442, 444, 446, 450, 455, 458, 460, 464, 465, 466, 469, 471, 475, 480, 483, 485, 488, 490, 492, 496, 500, 502, 504, 505, 510, 512, 520, 525, 530, 540, 545, 555, 570, 572, 575, 576, 577, 584, 590, 593, 595, 600, 605, 610, 620, 624, 630, 635, 636, 640, 647, 648, 660, 665, 674, 680, 683, 690, 695, 706, 710, 712, 714, 715, 716, 725, 730, 735, 740, 745, 750, 760, 765, 769, 776, 786, 790, 794, 800, 810, 814, 815, 820, 825, 828, 834, 840, 856, 860, 865, 868, 880, 884, 900, 902, 910, 912, 920, 925, 930, 935, 939, 945, 950, 960, 980, 996, 998, 1000, 1004, 1030, 1035, 1050, 1055, 1075, 1080, 1082, 1095, 1100, 1109, 1110, 1115, 1140, 1170, 1182, 1194, 1200, 1210, 1220, 1228, 1230, 1235, 1245, 1260, 1279, 1285, 1290, 1300, 1305, 1330, 1355, 1364, 1365, 1366, 1370, 1380, 1390, 1405, 1415, 1420, 1436, 1475, 1500, 1520, 1541, 1575, 1620, 1660, 1680, 1727, 1740, 1745, 1760, 1780, 1840, 1860, 1880, 1920, 1940, 1965, 1980, 2000, 2010, 2430, 2550, 2640, 2660, 2760, 2824, 2840, 2880, 4660, 5120, 5300]
+Total entries: 7419
+
+Distribution (integer values only, top occurrences):
+    0 sessions:   607  ##################################################
+    1 sessions:   643  ##################################################
+    2 sessions:   634  ##################################################
+    3 sessions:   565  ##################################################
+    4 sessions:   489  ##################################################
+    5 sessions:   454  ##################################################
+    6 sessions:   416  ##################################################
+    7 sessions:   309  ##################################################
+    8 sessions:   256  ##################################################
+    9 sessions:   265  ##################################################
+   10 sessions:   257  ##################################################
+   11 sessions:   235  ###############################################
+   12 sessions:   213  ##########################################
+   13 sessions:    74  ##############
+   14 sessions:    45  #########
+   15 sessions:    24  ####
+   16 sessions:    27  #####
+   17 sessions:    27  #####
+   18 sessions:    29  #####
+   19 sessions:    28  #####
+   20 sessions:    28  #####
+   21 sessions:    28  #####
+   22 sessions:    21  ####
+   23 sessions:    24  ####
+   24 sessions:    31  ######
+   25 sessions:    33  ######
+   26 sessions:    31  ######
+   27 sessions:    24  ####
+   28 sessions:    35  #######
+   29 sessions:    24  ####
+   30 sessions:     9  #
+   31 sessions:     1  
+   32 sessions:     1  
+   34 sessions:     1  
+   35 sessions:     2  
+   36 sessions:     1  
+   38 sessions:     1  
+   40 sessions:     3  
+   41 sessions:     1  
+   42 sessions:     1  
+   43 sessions:     1  
+   44 sessions:     2  
+   45 sessions:     3  
+   48 sessions:     2  
+   50 sessions:     1  
+   56 sessions:     1  
+   61 sessions:     1  
+   65 sessions:     2  
+   70 sessions:     1  
+   84 sessions:     2  
+   86 sessions:     1  
+   93 sessions:     1  
+   95 sessions:     5  #
+  100 sessions:     2  
+  101 sessions:     2  
+  104 sessions:     2  
+  107 sessions:     1  
+  108 sessions:     1  
+  110 sessions:     2  
+  120 sessions:     5  #
+  125 sessions:     2  
+  129 sessions:     2  
+  130 sessions:     1  
+  134 sessions:     1  
+  136 sessions:     1  
+  140 sessions:     4  
+  160 sessions:     2  
+  165 sessions:     4  
+  170 sessions:     2  
+  180 sessions:     4  
+  183 sessions:     2  
+  184 sessions:     1  
+  188 sessions:     1  
+  190 sessions:     3  
+  192 sessions:     1  
+  196 sessions:     3  
+  200 sessions:     4  
+  204 sessions:     1  
+  205 sessions:     1  
+  210 sessions:     2  
+  215 sessions:    12  ##
+  220 sessions:     3  
+  227 sessions:     1  
+  230 sessions:     2  
+  239 sessions:     1  
+  240 sessions:     2  
+  243 sessions:     2  
+  244 sessions:     3  
+  245 sessions:     4  
+  260 sessions:     7  #
+  262 sessions:     1  
+  265 sessions:     1  
+  267 sessions:     1  
+  270 sessions:     1  
+  275 sessions:     4  
+  276 sessions:     1  
+  280 sessions:     2  
+  286 sessions:     1  
+  288 sessions:     2  
+  290 sessions:     3  
+  291 sessions:     1  
+  294 sessions:     1  
+  296 sessions:     1  
+  300 sessions:     4  
+  305 sessions:     2  
+  309 sessions:     1  
+  310 sessions:     3  
+  311 sessions:     1  
+  315 sessions:     2  
+  320 sessions:     2  
+  324 sessions:     1  
+  325 sessions:     1  
+  328 sessions:     4  
+  330 sessions:     4  
+  331 sessions:     1  
+  335 sessions:     2  
+  336 sessions:     1  
+  340 sessions:     2  
+  347 sessions:     2  
+  348 sessions:     2  
+  350 sessions:     2  
+  360 sessions:     2  
+  364 sessions:     6  #
+  365 sessions:     6  #
+  368 sessions:     1  
+  370 sessions:     1  
+  374 sessions:     2  
+  375 sessions:     1  
+  380 sessions:    11  ##
+  386 sessions:     3  
+  390 sessions:     2  
+  395 sessions:     3  
+  400 sessions:     2  
+  401 sessions:     1  
+  405 sessions:     9  #
+  406 sessions:     1  
+  410 sessions:     8  #
+  414 sessions:     1  
+  415 sessions:     1  
+  416 sessions:     1  
+  420 sessions:     3  
+  425 sessions:     2  
+  430 sessions:     2  
+  435 sessions:     1  
+  436 sessions:     1  
+  440 sessions:     4  
+  442 sessions:     1  
+  444 sessions:     1  
+  446 sessions:     1  
+  450 sessions:     4  
+  455 sessions:     1  
+  458 sessions:     1  
+  460 sessions:     3  
+  464 sessions:     1  
+  465 sessions:     1  
+  466 sessions:     1  
+  469 sessions:     1  
+  471 sessions:     1  
+  475 sessions:     3  
+  480 sessions:     1  
+  483 sessions:     1  
+  485 sessions:     1  
+  488 sessions:     3  
+  490 sessions:     2  
+  492 sessions:     1  
+  496 sessions:     1  
+  500 sessions:     7  #
+  502 sessions:     1  
+  504 sessions:     1  
+  505 sessions:     1  
+  510 sessions:     1  
+  512 sessions:     1  
+  520 sessions:     4  
+  525 sessions:     1  
+  530 sessions:     8  #
+  540 sessions:     1  
+  545 sessions:     3  
+  555 sessions:     1  
+  570 sessions:     4  
+  572 sessions:     1  
+  575 sessions:     1  
+  576 sessions:     1  
+  577 sessions:     2  
+  584 sessions:     1  
+  590 sessions:     1  
+  593 sessions:     1  
+  595 sessions:     1  
+  600 sessions:     1  
+  605 sessions:     1  
+  610 sessions:     3  
+  620 sessions:     3  
+  624 sessions:     3  
+  630 sessions:     3  
+  635 sessions:     1  
+  636 sessions:     1  
+  640 sessions:     2  
+  647 sessions:     1  
+  648 sessions:     1  
+  660 sessions:     1  
+  665 sessions:    11  ##
+  674 sessions:     2  
+  680 sessions:     5  #
+  683 sessions:     1  
+  690 sessions:     2  
+  695 sessions:     1  
+  706 sessions:     2  
+  710 sessions:     5  #
+  712 sessions:     1  
+  714 sessions:     2  
+  715 sessions:     2  
+  716 sessions:     1  
+  725 sessions:     5  #
+  730 sessions:     5  #
+  735 sessions:     1  
+  740 sessions:     3  
+  745 sessions:     1  
+  750 sessions:     2  
+  760 sessions:     1  
+  765 sessions:     5  #
+  769 sessions:     1  
+  776 sessions:     1  
+  786 sessions:     1  
+  790 sessions:     1  
+  794 sessions:     1  
+  800 sessions:     7  #
+  810 sessions:     1  
+  814 sessions:     1  
+  815 sessions:     1  
+  820 sessions:     1  
+  825 sessions:     1  
+  828 sessions:     1  
+  834 sessions:     1  
+  840 sessions:     3  
+  856 sessions:     1  
+  860 sessions:     2  
+  865 sessions:     1  
+  868 sessions:     1  
+  880 sessions:     3  
+  884 sessions:     1  
+  900 sessions:     3  
+  902 sessions:     1  
+  910 sessions:     2  
+  912 sessions:     2  
+  920 sessions:     2  
+  925 sessions:     2  
+  930 sessions:     1  
+  935 sessions:     1  
+  939 sessions:     1  
+  945 sessions:     1  
+  950 sessions:     1  
+  960 sessions:     2  
+  980 sessions:     2  
+  996 sessions:     2  
+  998 sessions:     1  
+  1000 sessions:     1  
+  1004 sessions:     2  
+  1030 sessions:     1  
+  1035 sessions:     1  
+  1050 sessions:     2  
+  1055 sessions:     1  
+  1075 sessions:     1  
+  1080 sessions:     1  
+  1082 sessions:     2  
+  1095 sessions:     1  
+  1100 sessions:     2  
+  1109 sessions:     1  
+  1110 sessions:     3  
+  1115 sessions:     2  
+  1140 sessions:     2  
+  1170 sessions:     3  
+  1182 sessions:     1  
+  1194 sessions:     1  
+  1200 sessions:     1  
+  1210 sessions:     1  
+  1220 sessions:     1  
+  1228 sessions:     1  
+  1230 sessions:     1  
+  1235 sessions:     1  
+  1245 sessions:     4  
+  1260 sessions:     1  
+  1279 sessions:     1  
+  1285 sessions:     1  
+  1290 sessions:     3  
+  1300 sessions:     1  
+  1305 sessions:     2  
+  1330 sessions:     1  
+  1355 sessions:     1  
+  1364 sessions:     2  
+  1365 sessions:     1  
+  1366 sessions:     1  
+  1370 sessions:     1  
+  1380 sessions:     6  #
+  1390 sessions:     1  
+  1405 sessions:     1  
+  1415 sessions:     1  
+  1420 sessions:     1  
+  1436 sessions:     1  
+  1475 sessions:     1  
+  1500 sessions:     4  
+  1520 sessions:     1  
+  1541 sessions:     2  
+  1575 sessions:     1  
+  1620 sessions:     1  
+  1660 sessions:     1  
+  1680 sessions:     1  
+  1727 sessions:     1  
+  1740 sessions:     1  
+  1745 sessions:     1  
+  1760 sessions:     3  
+  1780 sessions:     1  
+  1840 sessions:     2  
+  1860 sessions:     1  
+  1880 sessions:     2  
+  1920 sessions:     3  
+  1940 sessions:     1  
+  1965 sessions:     1  
+  1980 sessions:     1  
+  2000 sessions:     3  
+  2010 sessions:     1  
+  2430 sessions:     1  
+  2550 sessions:     1  
+  2640 sessions:     1  
+  2660 sessions:     1  
+  2760 sessions:     1  
+  2824 sessions:     1  
+  2840 sessions:     1  
+  2880 sessions:     1  
+  4660 sessions:     1  
+  5120 sessions:     1  
+  5300 sessions:     1  
+
+--- Package Names (all unique, categorized) ---
+Total package entries: 10352
+
+Package size distribution (base + bonus = total):
+   Package  Total   Count
+----------  -----  ------
+      10+3     13     890
+       6+1      7     842
+     20+10     30     255
+      10+4     14     151
+        15     15      64
+       3+1      4      52
+         6      6      45
+         2      2      44
+         3      3      38
+       5+1      6      34
+        10     10      32
+       7+3     10      30
+       7+2      9      29
+       6+2      8      29
+      10+1     11      29
+      10+2     12      28
+      10+5     15      24
+      13+2     15      24
+       7+1      8      23
+         5      5      20
+       5+2      7      14
+      12+3     15      13
+      20+3     23      13
+      11+2     13      13
+      13+1     14       9
+       8+6     14       6
+       4+1      5       5
+        20     20       4
+        24     24       4
+      20+5     25       3
+       1+1      2       3
+      12+1     13       3
+         4      4       3
+      15+7     22       1
+        14     14       1
+   1000+10   1010       1
+       3+4      7       1
+
+By total session count:
+   13 sessions:   906 packages  ##################################################
+    7 sessions:   857 packages  ##################################################
+   30 sessions:   255 packages  ##################################################
+   14 sessions:   167 packages  ##################################################
+   15 sessions:   125 packages  ##################################################
+    6 sessions:    79 packages  #######################################
+   10 sessions:    62 packages  ###############################
+    4 sessions:    55 packages  ###########################
+    8 sessions:    52 packages  ##########################
+    2 sessions:    47 packages  #######################
+    3 sessions:    38 packages  ###################
+    9 sessions:    29 packages  ##############
+   11 sessions:    29 packages  ##############
+   12 sessions:    28 packages  ##############
+    5 sessions:    25 packages  ############
+   23 sessions:    13 packages  ######
+   20 sessions:     4 packages  ##
+   24 sessions:     4 packages  ##
+   25 sessions:     3 packages  #
+   22 sessions:     1 packages  
+  1010 sessions:     1 packages  
+
+  Smallest package: 2 sessions
+  Largest package:  1010 sessions
+  Most common:      13 sessions (906 times)
+  Average:          12.3 sessions
+  Median:           13.0 sessions
+
+--- Top 25 most common package descriptions ---
+   207x  $800 credit 10% off removal and spa
+   164x  $500 credit 5% off removal and spa
+   102x  6 sessions kira foc 1
+    91x  10 sessions kira foc 3 kira
+    88x  $1500 credit 20% off removal and spa
+    55x  $1380 credit 10% off removal and spa
+    55x  $1500 credit 15% off removal and spa
+    54x  $230 cny bundle 10% off
+    53x  10 kira foc 3 kira (free 10*7 days, 3*21 days, lashspa, remo
+    51x  $2000 credit 20% off removal and spa
+    50x  3 kira foc 1 kiki (free 7 days, removal)
+    47x  10 sessions kira foc 3
+    45x  20 kiki foc 10 kiki
+    43x  $800 credit 15% off removal and spa
+    43x  6 21 days touchup
+    40x  20 kiki foc 10 kiki (free 7 days, removal)
+    40x  6 sessions kiki foc 1
+    39x  6+1
+    39x  6 kira foc 1 kira (free 7 days, lashspa, removal)
+    39x  $500 credit 10% off removal and spa
+    39x  already inform no more per session
+    37x  6 kiki foc 1 kiki (free 7 days, lashspa, removal)
+    37x  10 sessions kira foc 3 kira (removal and spa)
+    36x  10 sessions kiki foc 3 kiki
+    35x  10 sessions kiki foc 3
+
+--- Starting session counts (max 'After today' per customer) ---
+Customers with identifiable max sessions: 869
+    1 max sessions:   37 customers  #####################################
+    2 max sessions:   48 customers  ########################################
+    3 max sessions:   37 customers  #####################################
+    4 max sessions:   33 customers  #################################
+    5 max sessions:   35 customers  ###################################
+    6 max sessions:   67 customers  ########################################
+    7 max sessions:   79 customers  ########################################
+    8 max sessions:   21 customers  #####################
+    9 max sessions:   21 customers  #####################
+   10 max sessions:   31 customers  ###############################
+   11 max sessions:   25 customers  #########################
+   12 max sessions:   58 customers  ########################################
+   13 max sessions:   79 customers  ########################################
+   14 max sessions:   13 customers  #############
+   15 max sessions:    9 customers  #########
+   16 max sessions:    2 customers  ##
+   17 max sessions:    2 customers  ##
+   18 max sessions:    3 customers  ###
+   19 max sessions:    5 customers  #####
+   20 max sessions:    3 customers  ###
+   21 max sessions:    4 customers  ####
+   22 max sessions:    4 customers  ####
+   24 max sessions:    4 customers  ####
+   25 max sessions:    7 customers  #######
+   26 max sessions:    5 customers  #####
+   27 max sessions:    2 customers  ##
+   28 max sessions:    7 customers  #######
+   29 max sessions:    6 customers  ######
+   30 max sessions:   19 customers  ###################
+   31 max sessions:    1 customers  #
+   38 max sessions:    1 customers  #
+   50 max sessions:    1 customers  #
+   95 max sessions:    1 customers  #
+  165 max sessions:    1 customers  #
+  172 max sessions:    2 customers  ##
+  183 max sessions:    2 customers  ##
+  191 max sessions:    1 customers  #
+  202 max sessions:    1 customers  #
+  210 max sessions:    2 customers  ##
+  262 max sessions:    1 customers  #
+  291 max sessions:    1 customers  #
+  300 max sessions:    1 customers  #
+  311 max sessions:    1 customers  #
+  320 max sessions:    1 customers  #
+  321 max sessions:    2 customers  ##
+  324 max sessions:    1 customers  #
+  330 max sessions:    3 customers  ###
+  333 max sessions:    1 customers  #
+  340 max sessions:    2 customers  ##
+  348 max sessions:    2 customers  ##
+  357 max sessions:    8 customers  ########
+  364 max sessions:    3 customers  ###
+  365 max sessions:   10 customers  ##########
+  372 max sessions:    2 customers  ##
+  374 max sessions:    2 customers  ##
+  378 max sessions:    4 customers  ####
+  380 max sessions:    5 customers  #####
+  381 max sessions:    2 customers  ##
+  384 max sessions:    1 customers  #
+  386 max sessions:    1 customers  #
+  389 max sessions:    1 customers  #
+  391 max sessions:    1 customers  #
+  392 max sessions:    1 customers  #
+  397 max sessions:    1 customers  #
+  398 max sessions:    1 customers  #
+  404 max sessions:    1 customers  #
+  405 max sessions:    2 customers  ##
+  410 max sessions:    5 customers  #####
+  415 max sessions:    1 customers  #
+  420 max sessions:    5 customers  #####
+  428 max sessions:    1 customers  #
+  430 max sessions:    1 customers  #
+  500 max sessions:   19 customers  ###################
+  505 max sessions:    1 customers  #
+  518 max sessions:    1 customers  #
+  520 max sessions:    1 customers  #
+  528 max sessions:    1 customers  #
+  532 max sessions:    1 customers  #
+  540 max sessions:    1 customers  #
+  587 max sessions:    1 customers  #
+  590 max sessions:    1 customers  #
+  595 max sessions:    1 customers  #
+  597 max sessions:    1 customers  #
+  600 max sessions:    2 customers  ##
+  624 max sessions:    1 customers  #
+  630 max sessions:    2 customers  ##
+  648 max sessions:    3 customers  ###
+  665 max sessions:    2 customers  ##
+  674 max sessions:    2 customers  ##
+  680 max sessions:    1 customers  #
+  682 max sessions:    1 customers  #
+  683 max sessions:    1 customers  #
+  684 max sessions:    1 customers  #
+  691 max sessions:    1 customers  #
+  694 max sessions:    1 customers  #
+  696 max sessions:    1 customers  #
+  697 max sessions:    1 customers  #
+  704 max sessions:    1 customers  #
+  706 max sessions:    1 customers  #
+  710 max sessions:    1 customers  #
+  750 max sessions:    1 customers  #
+  800 max sessions:    6 customers  ######
+  840 max sessions:    1 customers  #
+  848 max sessions:    1 customers  #
+  849 max sessions:    1 customers  #
+  865 max sessions:    4 customers  ####
+  910 max sessions:    2 customers  ##
+  920 max sessions:    1 customers  #
+  924 max sessions:    1 customers  #
+  947 max sessions:    1 customers  #
+  1000 max sessions:    6 customers  ######
+  1048 max sessions:    1 customers  #
+  1110 max sessions:    1 customers  #
+  1182 max sessions:    1 customers  #
+  1228 max sessions:    2 customers  ##
+  1245 max sessions:    1 customers  #
+  1248 max sessions:    1 customers  #
+  1253 max sessions:    1 customers  #
+  1278 max sessions:    1 customers  #
+  1342 max sessions:    1 customers  #
+  1357 max sessions:    1 customers  #
+  1364 max sessions:    1 customers  #
+  1365 max sessions:    1 customers  #
+  1380 max sessions:    2 customers  ##
+  1390 max sessions:    1 customers  #
+  1397 max sessions:    1 customers  #
+  1475 max sessions:    1 customers  #
+  1500 max sessions:   11 customers  ###########
+  1920 max sessions:    1 customers  #
+  2086 max sessions:    1 customers  #
+  2100 max sessions:    2 customers  ##
+  2202 max sessions:    1 customers  #
+  2824 max sessions:    1 customers  #
+  2840 max sessions:    1 customers  #
+  2849 max sessions:    1 customers  #
+  3000 max sessions:    1 customers  #
+
+======================================================================
+2. CREDIT ANALYSIS
+======================================================================
+
+Total payment entries: 10525
+
+--- Credit payment entries: 1373 ---
+Top 20 credit payment values:
+   114x  credit-135
+   111x  credit-120
+    77x  credit-151.2
+    62x  credit-80
+    59x  credit-127.5
+    51x  credit-90
+    49x  credit-134.4
+    44x  credit-142.5
+    39x  credit-142.8
+    35x  credit-159.6
+    30x  credit-101.25
+    28x  credit-160
+    28x  credit-95
+    25x  credit-115.2
+    22x  credit-180
+    21x  credit-170
+    21x  credit-121.6
+    18x  credit -160
+    18x  credit-102.4
+    16x  credit-113.4
+
+--- Credit dollar amounts ---
+Entries with extractable amounts: 1315
+  $    6.80:    3x  ###
+  $    9.00:    2x  ##
+  $   16.00:    2x  ##
+  $   19.15:    1x  #
+  $   20.00:    4x  ####
+  $   25.65:    1x  #
+  $   30.40:    2x  ##
+  $   34.20:    3x  ###
+  $   36.10:    1x  #
+  $   37.50:    1x  #
+  $   45.00:    1x  #
+  $   47.70:    1x  #
+  $   50.00:    2x  ##
+  $   56.25:    2x  ##
+  $   60.00:    9x  #########
+  $   64.00:    6x  ######
+  $   67.50:    7x  #######
+  $   71.25:    1x  #
+  $   72.00:    1x  #
+  $   75.00:   16x  ################
+  $   76.80:    3x  ###
+  $   79.20:    4x  ####
+  $   80.00:   72x  ########################################
+  $   84.00:    6x  ######
+  $   84.15:    1x  #
+  $   85.00:   24x  ########################
+  $   86.40:    4x  ####
+  $   89.10:    5x  #####
+  $   90.00:   55x  ########################################
+  $   94.00:    2x  ##
+  $   94.40:    1x  #
+  $   95.00:   33x  #################################
+  $   95.20:    1x  #
+  $   95.60:    3x  ###
+  $   95.62:   16x  ################
+  $   97.92:    1x  #
+  $   99.00:    1x  #
+  $  100.00:   12x  ############
+  $  100.80:    9x  #########
+  $  101.00:    3x  ###
+  $  101.15:    1x  #
+  $  101.25:   40x  ########################################
+  $  102.40:   24x  ########################
+  $  104.10:    1x  #
+  $  106.80:    2x  ##
+  $  106.87:    2x  ##
+  $  107.10:    8x  ########
+  $  107.25:    1x  #
+  $  108.00:    1x  #
+  $  108.80:    2x  ##
+  $  110.00:    1x  #
+  $  110.40:    2x  ##
+  $  112.50:    1x  #
+  $  113.40:   17x  #################
+  $  114.00:    2x  ##
+  $  115.20:   29x  #############################
+  $  117.00:    3x  ###
+  $  117.30:    1x  #
+  $  118.40:    1x  #
+  $  119.70:    1x  #
+  $  119.85:    1x  #
+  $  120.00:  138x  ########################################
+  $  121.60:   25x  #########################
+  $  125.80:    2x  ##
+  $  126.00:    2x  ##
+  $  126.90:    2x  ##
+  $  127.50:   67x  ########################################
+  $  133.00:    1x  #
+  $  133.20:    1x  #
+  $  133.95:    1x  #
+  $  134.00:    1x  #
+  $  134.40:   62x  ########################################
+  $  135.00:  142x  ########################################
+  $  136.00:    3x  ###
+  $  138.00:    2x  ##
+  $  140.60:    2x  ##
+  $  141.50:    1x  #
+  $  141.60:    1x  #
+  $  142.40:    1x  #
+  $  142.50:   52x  ########################################
+  $  142.80:   44x  ########################################
+  $  144.50:    2x  ##
+  $  150.10:    1x  #
+  $  150.40:    4x  ####
+  $  151.20:   85x  ########################################
+  $  152.00:    1x  #
+  $  153.00:    2x  ##
+  $  159.50:    3x  ###
+  $  159.60:   37x  #####################################
+  $  160.00:   50x  ########################################
+  $  160.20:    1x  #
+  $  169.10:    1x  #
+  $  169.20:   18x  ##################
+  $  170.00:   22x  ######################
+  $  176.00:    1x  #
+  $  178.60:   14x  ##############
+  $  178.90:    1x  #
+  $  180.00:   32x  ################################
+  $  182.40:    8x  ########
+  $  187.20:    1x  #
+  $  190.00:    2x  ##
+  $  193.80:    1x  #
+  $  195.70:    1x  #
+  $  198.00:    1x  #
+  $  209.00:    1x  #
+  $  230.40:    1x  #
+  $  255.00:    1x  #
+  $  319.20:    4x  ####
+  $  331.50:    3x  ###
+  $  351.00:    1x  #
+  $  390.00:    1x  #
+  $  460.00:    1x  #
+
+  Min: $6.80  Max: $460.00  Mean: $125.13  Median: $127.50
+
+--- Payment method breakdown ---
+  Package                5959  ( 56.6%)
+  Credit                 1373  ( 13.0%)
+  Credit Card            1012  (  9.6%)
+  NETS                    982  (  9.3%)
+  Other                   647  (  6.1%)
+  [Header/Note]           379  (  3.6%)
+  PayNow                   83  (  0.8%)
+  Atome                    57  (  0.5%)
+  Cash                     20  (  0.2%)
+  FOC/Free                 13  (  0.1%)
+
+======================================================================
+3. PACKAGE SIZE SUMMARY
+======================================================================
+
+  Distinct package formulas: 37
+  Smallest package: 2 sessions
+  Largest package:  1010 sessions
+  Most common:      13 sessions (906 times)
+  Average size:     12.3 sessions
+  Median size:      13.0 sessions
+  10th percentile:   7 sessions
+  25th percentile:   7 sessions
+  50th percentile:   13 sessions
+  75th percentile:   13 sessions
+  90th percentile:   20 sessions
+
+======================================================================
+4. RENEWAL ALERT THRESHOLD ANALYSIS
+======================================================================
+
+--- Sessions remaining when customers purchase a NEW package ---
+Total renewal events: 2280
+With numeric session count: 2074
+
+Sessions remaining at renewal (positive only, n=1686):
+    1 sessions left:  391 renewals  ########################################
+    2 sessions left:  344 renewals  ########################################
+    3 sessions left:  229 renewals  ########################################
+    4 sessions left:  124 renewals  ########################################
+    5 sessions left:   65 renewals  ########################################
+    6 sessions left:   31 renewals  ###############################
+    7 sessions left:   30 renewals  ##############################
+    8 sessions left:   18 renewals  ##################
+    9 sessions left:   28 renewals  ############################
+   10 sessions left:   19 renewals  ###################
+   11 sessions left:   16 renewals  ################
+   12 sessions left:   13 renewals  #############
+   13 sessions left:    7 renewals  #######
+   14 sessions left:    4 renewals  ####
+   15 sessions left:    3 renewals  ###
+   16 sessions left:    3 renewals  ###
+   17 sessions left:    6 renewals  ######
+   18 sessions left:    4 renewals  ####
+   19 sessions left:    5 renewals  #####
+   20 sessions left:    8 renewals  ########
+   21 sessions left:   12 renewals  ############
+   22 sessions left:    6 renewals  ######
+   23 sessions left:    6 renewals  ######
+   24 sessions left:    8 renewals  ########
+   25 sessions left:    2 renewals  ##
+   26 sessions left:    5 renewals  #####
+   27 sessions left:    2 renewals  ##
+   28 sessions left:    4 renewals  ####
+   30 sessions left:    3 renewals  ###
+   34 sessions left:    1 renewals  #
+   35 sessions left:    1 renewals  #
+   40 sessions left:    2 renewals  ##
+   41 sessions left:    1 renewals  #
+   42 sessions left:    2 renewals  ##
+   44 sessions left:    1 renewals  #
+   45 sessions left:    1 renewals  #
+   46 sessions left:    1 renewals  #
+   48 sessions left:    1 renewals  #
+   50 sessions left:    2 renewals  ##
+   56 sessions left:    1 renewals  #
+   59 sessions left:    2 renewals  ##
+   61 sessions left:    1 renewals  #
+   63 sessions left:    1 renewals  #
+   64 sessions left:    3 renewals  ###
+   65 sessions left:    2 renewals  ##
+   70 sessions left:    2 renewals  ##
+   71 sessions left:    2 renewals  ##
+   72 sessions left:    2 renewals  ##
+   73 sessions left:    2 renewals  ##
+   75 sessions left:    2 renewals  ##
+   76 sessions left:    2 renewals  ##
+   77 sessions left:    1 renewals  #
+   78 sessions left:    1 renewals  #
+   83 sessions left:    1 renewals  #
+   88 sessions left:    1 renewals  #
+   91 sessions left:    1 renewals  #
+   92 sessions left:    1 renewals  #
+   94 sessions left:    1 renewals  #
+   95 sessions left:    4 renewals  ####
+   97 sessions left:    2 renewals  ##
+  100 sessions left:    1 renewals  #
+  101 sessions left:    1 renewals  #
+  102 sessions left:    1 renewals  #
+  103 sessions left:    2 renewals  ##
+  108 sessions left:    6 renewals  ######
+  110 sessions left:    1 renewals  #
+  112 sessions left:    1 renewals  #
+  113 sessions left:    1 renewals  #
+  114 sessions left:    1 renewals  #
+  119 sessions left:    2 renewals  ##
+  120 sessions left:    2 renewals  ##
+  125 sessions left:    1 renewals  #
+  129 sessions left:    2 renewals  ##
+  130 sessions left:    2 renewals  ##
+  134 sessions left:    1 renewals  #
+  135 sessions left:    2 renewals  ##
+  136 sessions left:    1 renewals  #
+  140 sessions left:    1 renewals  #
+  143 sessions left:    1 renewals  #
+  153 sessions left:    1 renewals  #
+  156 sessions left:    1 renewals  #
+  157 sessions left:    1 renewals  #
+  159 sessions left:    2 renewals  ##
+  165 sessions left:    1 renewals  #
+  166 sessions left:    1 renewals  #
+  169 sessions left:    2 renewals  ##
+  170 sessions left:    1 renewals  #
+  172 sessions left:    1 renewals  #
+  177 sessions left:    2 renewals  ##
+  180 sessions left:    4 renewals  ####
+  185 sessions left:    2 renewals  ##
+  189 sessions left:    1 renewals  #
+  190 sessions left:    2 renewals  ##
+  191 sessions left:    1 renewals  #
+  193 sessions left:    3 renewals  ###
+  195 sessions left:    2 renewals  ##
+  196 sessions left:    2 renewals  ##
+  197 sessions left:    2 renewals  ##
+  198 sessions left:    1 renewals  #
+  200 sessions left:    2 renewals  ##
+  201 sessions left:    1 renewals  #
+  202 sessions left:    1 renewals  #
+  208 sessions left:    1 renewals  #
+  210 sessions left:    1 renewals  #
+  215 sessions left:    2 renewals  ##
+  218 sessions left:    1 renewals  #
+  226 sessions left:    1 renewals  #
+  228 sessions left:    1 renewals  #
+  234 sessions left:    2 renewals  ##
+  236 sessions left:    1 renewals  #
+  240 sessions left:    1 renewals  #
+  242 sessions left:    1 renewals  #
+  243 sessions left:    2 renewals  ##
+  244 sessions left:    1 renewals  #
+  245 sessions left:    2 renewals  ##
+  252 sessions left:    1 renewals  #
+  254 sessions left:    1 renewals  #
+  255 sessions left:    2 renewals  ##
+  256 sessions left:    1 renewals  #
+  257 sessions left:    1 renewals  #
+  260 sessions left:    4 renewals  ####
+  262 sessions left:    1 renewals  #
+  263 sessions left:    1 renewals  #
+  267 sessions left:    1 renewals  #
+  270 sessions left:    2 renewals  ##
+  276 sessions left:    1 renewals  #
+  279 sessions left:    1 renewals  #
+  281 sessions left:    1 renewals  #
+  290 sessions left:    2 renewals  ##
+  294 sessions left:    3 renewals  ###
+  296 sessions left:    2 renewals  ##
+  300 sessions left:    1 renewals  #
+  318 sessions left:    1 renewals  #
+  328 sessions left:    3 renewals  ###
+  329 sessions left:    1 renewals  #
+  330 sessions left:    3 renewals  ###
+  335 sessions left:    1 renewals  #
+  336 sessions left:    1 renewals  #
+  348 sessions left:    3 renewals  ###
+  357 sessions left:    1 renewals  #
+  365 sessions left:    1 renewals  #
+  368 sessions left:    2 renewals  ##
+  372 sessions left:    2 renewals  ##
+  375 sessions left:    1 renewals  #
+  378 sessions left:    2 renewals  ##
+  381 sessions left:    1 renewals  #
+  391 sessions left:    2 renewals  ##
+  395 sessions left:    2 renewals  ##
+  406 sessions left:    2 renewals  ##
+  408 sessions left:    1 renewals  #
+  410 sessions left:    2 renewals  ##
+  413 sessions left:    1 renewals  #
+  417 sessions left:    1 renewals  #
+  428 sessions left:    2 renewals  ##
+  442 sessions left:    1 renewals  #
+  450 sessions left:    3 renewals  ###
+  455 sessions left:    1 renewals  #
+  460 sessions left:    2 renewals  ##
+  462 sessions left:    1 renewals  #
+  469 sessions left:    1 renewals  #
+  474 sessions left:    2 renewals  ##
+  483 sessions left:    1 renewals  #
+  497 sessions left:    1 renewals  #
+  536 sessions left:    1 renewals  #
+  540 sessions left:    1 renewals  #
+  555 sessions left:    1 renewals  #
+  572 sessions left:    2 renewals  ##
+  575 sessions left:    1 renewals  #
+  577 sessions left:    2 renewals  ##
+  595 sessions left:    1 renewals  #
+  609 sessions left:    2 renewals  ##
+  668 sessions left:    1 renewals  #
+  674 sessions left:    1 renewals  #
+  677 sessions left:    1 renewals  #
+  690 sessions left:    1 renewals  #
+  695 sessions left:    1 renewals  #
+  712 sessions left:    1 renewals  #
+  744 sessions left:    4 renewals  ####
+  797 sessions left:    1 renewals  #
+  798 sessions left:    1 renewals  #
+  800 sessions left:    2 renewals  ##
+  804 sessions left:    1 renewals  #
+  812 sessions left:    1 renewals  #
+  815 sessions left:    1 renewals  #
+  825 sessions left:    1 renewals  #
+  857 sessions left:    1 renewals  #
+  860 sessions left:    1 renewals  #
+  894 sessions left:    1 renewals  #
+  908 sessions left:    1 renewals  #
+  935 sessions left:    1 renewals  #
+  950 sessions left:    1 renewals  #
+  957 sessions left:    1 renewals  #
+  960 sessions left:    1 renewals  #
+  971 sessions left:    1 renewals  #
+  973 sessions left:    2 renewals  ##
+  1000 sessions left:    1 renewals  #
+  1008 sessions left:    2 renewals  ##
+  1019 sessions left:    1 renewals  #
+  1021 sessions left:    1 renewals  #
+  1041 sessions left:    2 renewals  ##
+  1055 sessions left:    1 renewals  #
+  1077 sessions left:    1 renewals  #
+  1095 sessions left:    1 renewals  #
+  1115 sessions left:    1 renewals  #
+  1117 sessions left:    3 renewals  ###
+  1128 sessions left:    3 renewals  ###
+  1149 sessions left:    1 renewals  #
+  1169 sessions left:    2 renewals  ##
+  1179 sessions left:    2 renewals  ##
+  1228 sessions left:    2 renewals  ##
+  1230 sessions left:    1 renewals  #
+  1235 sessions left:    1 renewals  #
+  1248 sessions left:    2 renewals  ##
+  1253 sessions left:    4 renewals  ####
+  1296 sessions left:    2 renewals  ##
+  1339 sessions left:    1 renewals  #
+  1355 sessions left:    1 renewals  #
+  1365 sessions left:    1 renewals  #
+  1380 sessions left:    1 renewals  #
+  1424 sessions left:    1 renewals  #
+  1475 sessions left:    1 renewals  #
+  1659 sessions left:    1 renewals  #
+  1880 sessions left:    1 renewals  #
+  2550 sessions left:    1 renewals  #
+
+  Min: 1  Max: 2550
+  Mean: 79.1  Median: 3
+  25th percentile: 2
+  50th percentile: 3
+  75th percentile: 10
+  90th percentile: 228
+  Renewed with <= 1 sessions: 391 (23.2%)
+  Renewed with <= 2 sessions: 731 (43.4%)
+  Renewed with <= 3 sessions: 964 (57.2%)
+  Renewed with <= 4 sessions: 1088 (64.5%)
+  Renewed with <= 5 sessions: 1153 (68.4%)
+
+--- Credit balance values in 'After today (Current)' ---
+Entries with > 30 in 'After today': 1509
+These likely represent DOLLAR CREDIT balances, not session counts.
+  Range: 31 - 5300
+  Mean: 613  Median: 441
+
+--- Session-based vs Credit-based customers ---
+  Session-count entries (0-30): 5910
+  Credit-balance entries (>30): 1509
+
+======================================================================
+THRESHOLD RECOMMENDATION DATA POINTS
+======================================================================
+
+KEY FINDINGS:
+- Most common package sizes: [(13, 906), (7, 857), (30, 255)]
+- Average package: 12.3 sessions, median: 13.0
+- Smallest package: 2 sessions
+
+RENEWAL BEHAVIOR (when customers buy new packages):
+- Customers typically renew with 3 sessions left (median)
+- 75% of renewals happen with <= 10 sessions remaining
+- 50% of renewals happen with <= 3 sessions remaining
+- 25% of renewals happen with <= 2 sessions remaining
+
+PAYMENT BREAKDOWN:
+- Package (pre-paid sessions): 5959 entries
+- Credit (stored value): 1373 entries
+- One-time (CC/Cash/etc): 2154 entries
+
+======================================================================
+DONE
+======================================================================

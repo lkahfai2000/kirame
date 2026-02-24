@@ -10,7 +10,7 @@ from openpyxl import load_workbook
 from openpyxl.styles import PatternFill, Font, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
-TODAY = date(2026, 2, 23)
+TODAY = date(2026, 2, 24)
 
 # ─── Source files and sheets to process ───────────────────────────────────────
 FILES = {
@@ -349,11 +349,20 @@ def parse_sessions_remaining(val):
     return None
 
 
-def is_credit_balance(val):
-    """Values > 50 are likely dollar credit balances, not session counts."""
-    if pd.isna(val):
-        return False
-    return val > 50
+def detect_customer_type(package_name):
+    """Determine if a package is session-based or credit-based from its name.
+    Returns 'Credit Package', 'Session Package', or None.
+    """
+    if pd.isna(package_name):
+        return None
+    s = str(package_name).strip().lower()
+    if s in ["-", "nan", "", "none"]:
+        return None
+    if "$" in s or "credit" in s:
+        return "Credit Package"
+    if "session" in s or "foc" in s or "+" in s or "flexi" in s:
+        return "Session Package"
+    return "Session Package"  # default for named packages
 
 
 def clean_data(df):
@@ -364,6 +373,12 @@ def clean_data(df):
     df["Payment Method"] = df["Payment Method"].apply(clean_payment)
     df["Price"] = df["Price"].apply(clean_price)
     df["Visit Date"] = df["Visit Date"].apply(parse_visit_date)
+
+    # Ensure package columns exist (some sheets may not have them)
+    for col in ["Sessions Remaining", "Sessions Remaining (New)", "Current Package", "New Package"]:
+        if col not in df.columns:
+            df[col] = None
+
     df["Sessions Remaining"] = df["Sessions Remaining"].apply(parse_sessions_remaining)
     df["Sessions Remaining (New)"] = df["Sessions Remaining (New)"].apply(parse_sessions_remaining)
 
@@ -398,20 +413,18 @@ def clean_data(df):
 # ─── Step 3: Customer Summary ────────────────────────────────────────────────
 
 def build_customer_summary(df):
-    """Create one row per unique customer."""
-    # Work only with rows that have a visit date for date-based calculations
-    df_dated = df.dropna(subset=["Visit Date"])
-
+    """Create one row per unique customer with type detection and visit gap analysis."""
     customers = {}
     for mobile, group in df.groupby("Mobile"):
-        dated = group.dropna(subset=["Visit Date"])
+        dated = group.dropna(subset=["Visit Date"]).sort_values("Visit Date")
 
         # Most recent name
         if len(dated) > 0:
-            latest_row = dated.sort_values("Visit Date").iloc[-1]
+            latest_row = dated.iloc[-1]
             name = latest_row["Customer Name"]
         else:
-            name = group["Customer Name"].dropna().iloc[0] if len(group["Customer Name"].dropna()) > 0 else "Unknown"
+            names = group["Customer Name"].dropna()
+            name = names.iloc[0] if len(names) > 0 else "Unknown"
 
         # Visit stats
         visit_dates = dated["Visit Date"].sort_values()
@@ -420,37 +433,71 @@ def build_customer_summary(df):
         last_visit = visit_dates.iloc[-1] if len(visit_dates) > 0 else None
         days_since = (pd.Timestamp(TODAY) - last_visit).days if last_visit else None
 
+        # Visit gap analysis (unique visit days to avoid counting same-day visits)
+        unique_dates = visit_dates.drop_duplicates().sort_values()
+        avg_gap = None
+        last_gap = None
+        if len(unique_dates) >= 2:
+            gaps = unique_dates.diff().dropna().dt.days.values
+            avg_gap = round(float(np.mean(gaps)), 1)
+            last_gap = int(gaps[-1])
+
         # Spend
         total_spend = group["Price"].sum()
         if pd.isna(total_spend):
             total_spend = 0
 
-        # Sessions remaining — latest non-null value
-        # Distinguish session counts (<=50) from credit balances (>50)
-        sessions_cols = dated.sort_values("Visit Date")[["Sessions Remaining", "Sessions Remaining (New)"]].dropna(how="all")
-        sessions_remaining = None
-        credit_balance = None
-        if len(sessions_cols) > 0:
-            last_sess = sessions_cols.iloc[-1]
+        # Detect customer type from package name
+        pkg_cols_current = dated["Current Package"].dropna() if "Current Package" in dated.columns else pd.Series(dtype=str)
+        pkg_cols_new = dated["New Package"].dropna() if "New Package" in dated.columns else pd.Series(dtype=str)
+        # Filter out "-" and empty values
+        pkg_cols_current = pkg_cols_current[~pkg_cols_current.astype(str).str.strip().isin(["-", "", "nan"])]
+        pkg_cols_new = pkg_cols_new[~pkg_cols_new.astype(str).str.strip().isin(["-", "", "nan"])]
+
+        # Use the most recent package name (prefer New Package if available)
+        package_name = None
+        customer_type = "Walk-in"
+        if len(pkg_cols_new) > 0:
+            package_name = str(pkg_cols_new.iloc[-1]).strip()
+            ct = detect_customer_type(package_name)
+            if ct:
+                customer_type = ct
+        if customer_type == "Walk-in" and len(pkg_cols_current) > 0:
+            package_name = str(pkg_cols_current.iloc[-1]).strip()
+            ct = detect_customer_type(package_name)
+            if ct:
+                customer_type = ct
+
+        # Also check payment method — if they frequently pay with "Credit", likely credit customer
+        if customer_type == "Walk-in":
+            payments = group["Payment Method"].dropna()
+            if (payments == "Credit").sum() > (payments == "Package").sum() and (payments == "Credit").sum() > 0:
+                customer_type = "Credit Package"
+            elif (payments == "Package").sum() > 0:
+                customer_type = "Session Package"
+
+        # Balance — sessions remaining or credit balance based on customer type
+        sess_data = dated[["Sessions Remaining", "Sessions Remaining (New)"]].dropna(how="all")
+        balance = None
+        if len(sess_data) > 0:
+            last_sess = sess_data.iloc[-1]
             # Prefer "New" if available (they just bought), else "Current"
-            raw_val = None
             if pd.notna(last_sess.get("Sessions Remaining (New)")):
-                raw_val = last_sess["Sessions Remaining (New)"]
+                balance = last_sess["Sessions Remaining (New)"]
             elif pd.notna(last_sess.get("Sessions Remaining")):
-                raw_val = last_sess["Sessions Remaining"]
+                balance = last_sess["Sessions Remaining"]
 
-            if raw_val is not None:
-                if is_credit_balance(raw_val):
-                    credit_balance = raw_val
-                    sessions_remaining = None
-                else:
-                    sessions_remaining = raw_val
+        # Determine balance label based on customer type
+        if customer_type == "Credit Package":
+            balance_label = f"${balance:.2f}" if balance is not None else None
+        elif customer_type == "Session Package":
+            balance_label = f"{int(balance)} sessions" if balance is not None else None
+        else:
+            balance_label = None
 
-        has_sessions = sessions_remaining is not None and sessions_remaining > 0
-        has_credit = credit_balance is not None and credit_balance > 0
-        active_package = "Yes" if has_sessions or has_credit else "No"
+        active_package = "Yes" if (balance is not None and balance > 0) else "No"
 
-        # Preferred service (excluding package purchases and nulls)
+        # Preferred service (excluding package purchases)
         services = group["Service"].dropna()
         services = services[~services.isin(["Package Purchase"])]
         preferred_service = services.mode().iloc[0] if len(services) > 0 else None
@@ -460,20 +507,24 @@ def build_customer_summary(df):
         preferred_staff = staff.mode().iloc[0] if len(staff) > 0 else None
 
         # Last remark
-        remarks = dated.sort_values("Visit Date")["Remark"].dropna()
+        remarks = dated["Remark"].dropna()
         last_remark = remarks.iloc[-1] if len(remarks) > 0 else None
 
         customers[mobile] = {
             "Customer Name": name,
             "Mobile": mobile,
+            "Customer Type": customer_type,
+            "Package Name": package_name,
             "Total Visits": total_visits,
             "First Visit Date": first_visit,
             "Last Visit Date": last_visit,
-            "Credit Balance ($)": credit_balance,
             "Days Since Last Visit": days_since,
-            "Total Spend": round(total_spend, 2) if total_spend else 0,
-            "Sessions Remaining": sessions_remaining,
+            "Avg Visit Gap (days)": avg_gap,
+            "Last Visit Gap (days)": last_gap,
+            "Balance (Raw)": balance,
+            "Balance": balance_label,
             "Active Package": active_package,
+            "Total Spend": round(total_spend, 2) if total_spend else 0,
             "Preferred Service": preferred_service,
             "Preferred Staff": preferred_staff,
             "Last Remark": last_remark,
@@ -481,6 +532,12 @@ def build_customer_summary(df):
 
     summary = pd.DataFrame(customers.values())
     print(f"  Customer Summary: {len(summary)} unique customers")
+
+    # Print customer type distribution
+    print("\n  Customer Type Distribution:")
+    for ct, count in summary["Customer Type"].value_counts().items():
+        print(f"    {ct}: {count}")
+
     return summary
 
 
@@ -488,47 +545,73 @@ def build_customer_summary(df):
 
 def score_health(row):
     """
-    Rule 1: Days Since Last Visit
-    Rule 2: Package Sessions Remaining modifier
+    Rule 1: Days Since Last Visit → base tier
+    Rule 2: Balance Remaining (sessions or credit) → modifier
+
+    Session thresholds: 4+ = healthy, 1-3 = renewal zone, 0 = depleted
+    Credit thresholds: $300+ = healthy, <$300 = renewal zone, $0 = depleted
     """
     days = row["Days Since Last Visit"]
-    sessions = row["Sessions Remaining"]
-    credit = row.get("Credit Balance ($)")
+    balance = row.get("Balance (Raw)")
+    customer_type = row.get("Customer Type", "Walk-in")
 
     if pd.isna(days):
         return "Unknown"
 
-    # Has remaining value (sessions or credit)?
-    has_remaining = (pd.notna(sessions) and sessions > 0) or (pd.notna(credit) and credit > 0)
-    has_plenty = (pd.notna(sessions) and sessions >= 3) or (pd.notna(credit) and credit >= 100)
-
     # Rule 1: Base tier from recency
     if days <= 45:
-        tier = 2  # Active
+        tier = 2  # Recent
     elif days <= 90:
-        tier = 1  # Watch
+        tier = 1  # Drifting
     elif days <= 180:
         tier = 0  # At Risk
     else:
         tier = -1  # Churned
 
-    # Rule 2: Modifier from package/credit status
-    if has_plenty:
-        tier += 1  # Safer — lots of sessions or credit left
-    elif not has_remaining and days > 30:
-        tier -= 1  # Riskier — nothing left and not visiting
+    # Rule 2: Balance modifier based on customer type
+    in_renewal_zone = False
+    if customer_type == "Session Package":
+        if pd.notna(balance):
+            if balance >= 4:
+                tier += 1  # Healthy — lots of sessions
+            elif balance >= 1:
+                in_renewal_zone = True  # 1-3 sessions = renewal zone
+            else:
+                tier -= 1  # Depleted — 0 sessions
+        else:
+            # No balance data for a package customer = assume depleted
+            tier -= 1
+    elif customer_type == "Credit Package":
+        if pd.notna(balance):
+            if balance >= 300:
+                tier += 1  # Healthy — plenty of credit
+            elif balance > 0:
+                in_renewal_zone = True  # Under $300 = renewal zone
+            else:
+                tier -= 1  # Depleted — $0
+        else:
+            tier -= 1
+    # Walk-in: no modifier (tier stays as-is)
 
-    # Map tier to label
-    if tier >= 2:
+    # Hard rule: 180+ days = Churned, regardless of balance
+    if days > 180:
+        return "Churned"
+
+    # Map tier to label, with renewal zone override
+    if tier >= 3:
+        return "Loyal"
+    elif tier == 2:
+        if in_renewal_zone:
+            return "Renewal Due"
         return "Loyal"
     elif tier == 1:
-        if not has_remaining:
+        if in_renewal_zone:
             return "Renewal Due"
         return "Active"
     elif tier == 0:
-        if not has_remaining:
+        if in_renewal_zone:
             return "Renewal Due"
-        return "Active"
+        return "At Risk"
     elif tier == -1:
         return "At Risk"
     else:
@@ -561,48 +644,17 @@ STATUS_COLORS = {
 STATUS_ORDER = ["Churned", "At Risk", "Renewal Due", "Active", "Loyal", "Unknown"]
 
 
-def generate_excel(summary, transactions, output_path):
-    """Write both sheets to a formatted Excel file."""
-    # Sort summary by Health Status priority (worst first)
-    summary["_sort"] = summary["Health Status"].map(
-        {s: i for i, s in enumerate(STATUS_ORDER)}
-    )
-    summary = summary.sort_values(["_sort", "Days Since Last Visit"], ascending=[True, False])
-    summary = summary.drop(columns=["_sort"])
-
-    # Sort transactions by Visit Date descending
-    transactions = transactions.sort_values("Visit Date", ascending=False, na_position="last")
-
-    # Write to Excel
-    with pd.ExcelWriter(output_path, engine="openpyxl") as writer:
-        summary.to_excel(writer, sheet_name="Customer Summary", index=False)
-        transactions.to_excel(writer, sheet_name="Transaction Log", index=False)
-
-    # Format with openpyxl
-    wb = load_workbook(output_path)
-
-    # ── Format Customer Summary ──
-    ws = wb["Customer Summary"]
-    header_fill = PatternFill(start_color="4472C4", end_color="4472C4", fill_type="solid")
-    header_font = Font(bold=True, color="FFFFFF", size=11)
-    thin_border = Border(
-        left=Side(style="thin"),
-        right=Side(style="thin"),
-        top=Side(style="thin"),
-        bottom=Side(style="thin"),
-    )
-
-    # Find Health Status column index
+def format_sheet(ws, header_fill, header_font, thin_border, health_col_name=None):
+    """Apply standard formatting to a worksheet."""
     health_col = None
     for col_idx, cell in enumerate(ws[1], 1):
         cell.fill = header_fill
         cell.font = header_font
         cell.alignment = Alignment(horizontal="center", wrap_text=True)
         cell.border = thin_border
-        if cell.value == "Health Status":
+        if cell.value == health_col_name:
             health_col = col_idx
 
-    # Color-code rows by Health Status
     for row in ws.iter_rows(min_row=2, max_row=ws.max_row):
         for cell in row:
             cell.border = thin_border
@@ -613,42 +665,83 @@ def generate_excel(summary, transactions, output_path):
                 for cell in row:
                     cell.fill = STATUS_COLORS[status]
 
-    # Auto-width columns
     for col in ws.columns:
         max_len = 0
         col_letter = get_column_letter(col[0].column)
-        for cell in col:
+        for cell in col[:100]:
             if cell.value:
                 max_len = max(max_len, len(str(cell.value)))
-        ws.column_dimensions[col_letter].width = min(max_len + 2, 35)
+        ws.column_dimensions[col_letter].width = min(max_len + 2, 40)
 
-    # Freeze top row
     ws.freeze_panes = "A2"
-
-    # ── Format Transaction Log ──
-    ws2 = wb["Transaction Log"]
-    for col_idx, cell in enumerate(ws2[1], 1):
-        cell.fill = header_fill
-        cell.font = header_font
-        cell.alignment = Alignment(horizontal="center", wrap_text=True)
-        cell.border = thin_border
-
-    for col in ws2.columns:
-        max_len = 0
-        col_letter = get_column_letter(col[0].column)
-        for cell in col[:50]:  # Sample first 50 rows for width
-            if cell.value:
-                max_len = max(max_len, len(str(cell.value)))
-        ws2.column_dimensions[col_letter].width = min(max_len + 2, 35)
-
-    ws2.freeze_panes = "A2"
-
-    # Add auto-filter
     ws.auto_filter.ref = ws.dimensions
-    ws2.auto_filter.ref = ws2.dimensions
+
+
+def generate_excel(summary, transactions, output_path):
+    """Write 3 sheets to a formatted Excel file."""
+    # Sort summary by Health Status priority (worst first)
+    summary["_sort"] = summary["Health Status"].map(
+        {s: i for i, s in enumerate(STATUS_ORDER)}
+    )
+    summary = summary.sort_values(["_sort", "Days Since Last Visit"], ascending=[True, False])
+    summary = summary.drop(columns=["_sort"])
+
+    # Drop the raw balance column from display (keep human-readable "Balance")
+    display_summary = summary.drop(columns=["Balance (Raw)"], errors="ignore")
+
+    # Build Renewal Due action list
+    renewal = summary[summary["Health Status"] == "Renewal Due"].copy()
+    # Estimate next visit = Last Visit Date + Avg Visit Gap
+    if len(renewal) > 0 and "Avg Visit Gap (days)" in renewal.columns:
+        def calc_est_next(r):
+            if pd.notna(r.get("Last Visit Date")) and pd.notna(r.get("Avg Visit Gap (days)")):
+                gap = r["Avg Visit Gap (days)"]
+                if 0 < gap < 365:  # Cap at 1 year to avoid overflow
+                    return r["Last Visit Date"] + pd.Timedelta(days=int(gap))
+            return None
+        renewal["Est. Next Visit"] = renewal.apply(calc_est_next, axis=1)
+        renewal = renewal.sort_values("Est. Next Visit", na_position="last")
+
+    renewal_display = renewal[[
+        "Customer Name", "Mobile", "Customer Type", "Package Name",
+        "Balance", "Days Since Last Visit", "Avg Visit Gap (days)",
+        "Last Visit Date", "Preferred Service", "Preferred Staff",
+    ]].copy()
+    if "Est. Next Visit" in renewal.columns:
+        renewal_display["Est. Next Visit"] = renewal["Est. Next Visit"]
+
+    # Sort transactions by Visit Date descending
+    transactions = transactions.sort_values("Visit Date", ascending=False, na_position="last")
+
+    # Write to Excel
+    with pd.ExcelWriter(output_path, engine="openpyxl") as writer:
+        display_summary.to_excel(writer, sheet_name="Customer Summary", index=False)
+        renewal_display.to_excel(writer, sheet_name="Renewal Due", index=False)
+        transactions.to_excel(writer, sheet_name="Transaction Log", index=False)
+
+    # Format with openpyxl
+    wb = load_workbook(output_path)
+    header_fill = PatternFill(start_color="4472C4", end_color="4472C4", fill_type="solid")
+    header_font = Font(bold=True, color="FFFFFF", size=11)
+    thin_border = Border(
+        left=Side(style="thin"), right=Side(style="thin"),
+        top=Side(style="thin"), bottom=Side(style="thin"),
+    )
+
+    format_sheet(wb["Customer Summary"], header_fill, header_font, thin_border, "Health Status")
+    format_sheet(wb["Renewal Due"], header_fill, header_font, thin_border)
+    format_sheet(wb["Transaction Log"], header_fill, header_font, thin_border)
+
+    # Highlight Renewal Due sheet rows in yellow
+    ws_renewal = wb["Renewal Due"]
+    yellow = PatternFill(start_color="FFE699", end_color="FFE699", fill_type="solid")
+    for row in ws_renewal.iter_rows(min_row=2, max_row=ws_renewal.max_row):
+        for cell in row:
+            cell.fill = yellow
 
     wb.save(output_path)
     print(f"\n  Output saved to: {output_path}")
+    print(f"  Renewal Due list: {len(renewal_display)} customers to upsell")
 
 
 # ─── Main ────────────────────────────────────────────────────────────────────
